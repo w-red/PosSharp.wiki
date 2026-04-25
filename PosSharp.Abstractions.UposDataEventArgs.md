@@ -10,11 +10,33 @@ public sealed class UposDataEventArgs : PosSharp.Abstractions.UposEventArgs
 ```
 
 Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') &#129106; [System\.EventArgs](https://learn.microsoft.com/en-us/dotnet/api/system.eventargs 'System\.EventArgs') &#129106; [UposEventArgs](PosSharp.Abstractions.UposEventArgs.md 'PosSharp\.Abstractions\.UposEventArgs') &#129106; UposDataEventArgs
+### Constructors
 
-| Constructors | |
-| :--- | :--- |
-| [UposDataEventArgs\(int\)](PosSharp.Abstractions.UposDataEventArgs.UposDataEventArgs(int).md 'PosSharp\.Abstractions\.UposDataEventArgs\.UposDataEventArgs\(int\)') | Represents arguments for a DataEvent\. |
+<a name='PosSharp.Abstractions.UposDataEventArgs.UposDataEventArgs(int)'></a>
 
-| Properties | |
-| :--- | :--- |
-| [Status](PosSharp.Abstractions.UposDataEventArgs.Status.md 'PosSharp\.Abstractions\.UposDataEventArgs\.Status') | Gets the status of the data event\. |
+## UposDataEventArgs\(int\) Constructor
+
+Represents arguments for a DataEvent\.
+
+```csharp
+public UposDataEventArgs(int status);
+```
+#### Parameters
+
+<a name='PosSharp.Abstractions.UposDataEventArgs.UposDataEventArgs(int).status'></a>
+
+`status` [System\.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System\.Int32')
+### Properties
+
+<a name='PosSharp.Abstractions.UposDataEventArgs.Status'></a>
+
+## UposDataEventArgs\.Status Property
+
+Gets the status of the data event\.
+
+```csharp
+public int Status { get; }
+```
+
+#### Property Value
+[System\.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System\.Int32')

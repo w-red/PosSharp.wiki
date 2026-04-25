@@ -13,7 +13,20 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 ### Remarks
 Internal values are usually 1\-10000\.
+### Fields
 
-| Fields | |
-| :--- | :--- |
-| [AsyncFinished](PosSharp.Abstractions.OposCodes.AsyncFinished.md 'PosSharp\.Abstractions\.OposCodes\.AsyncFinished') | Asynchronous dispense operation has finished successfully\. |
+<a name='PosSharp.Abstractions.OposCodes.AsyncFinished'></a>
+
+## OposCodes\.AsyncFinished Field
+
+Asynchronous dispense operation has finished successfully\.
+
+```csharp
+public const int AsyncFinished = 91;
+```
+
+#### Field Value
+[System\.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System\.Int32')
+
+### Remarks
+CORRESPONDS TO: 91\.

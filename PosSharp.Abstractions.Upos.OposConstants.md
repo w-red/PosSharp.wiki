@@ -10,7 +10,17 @@ public static class OposConstants
 ```
 
 Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') &#129106; OposConstants
+### Fields
 
-| Fields | |
-| :--- | :--- |
-| [AsyncFinished](PosSharp.Abstractions.Upos.OposConstants.AsyncFinished.md 'PosSharp\.Abstractions\.Upos\.OposConstants\.AsyncFinished') | StatusUpdateEvent: Asynchronous operation finished\. |
+<a name='PosSharp.Abstractions.Upos.OposConstants.AsyncFinished'></a>
+
+## OposConstants\.AsyncFinished Field
+
+StatusUpdateEvent: Asynchronous operation finished\.
+
+```csharp
+public const int AsyncFinished = 91;
+```
+
+#### Field Value
+[System\.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System\.Int32')
