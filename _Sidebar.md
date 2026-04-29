@@ -27,6 +27,8 @@
   - [[PosSharp.Core.UposDeviceBase]]
   - [[PosSharp.Core.UposMediator]]
   - [[PosSharp.Core.UposMediatorExtensions]]
+  - [[PosSharp.Core.AtomicState_Generic]]
+  - [[PosSharp.Core.MediatorSnapshot]]
 - **Exceptions**
   - [[PosSharp.Core.UposStateException]]
   - [[PosSharp.Abstractions.UposException]]

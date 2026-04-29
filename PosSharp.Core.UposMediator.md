@@ -5,6 +5,9 @@
 
 A reactive implementation of the UPOS mediator\.
 
+### Remarks
+The `UposMediator` utilizes [AtomicState\<TState\>](PosSharp.Core.AtomicState_Generic.md) for its internal state management\. This ensures that state transitions \(e.g\., changing the device state or busy status\) are performed atomically and thread\-safely without the need for manual locking\.
+
 ```csharp
 public class UposMediator : PosSharp.Abstractions.IUposMediator, System.IDisposable
 ```
