@@ -2,37 +2,37 @@
 
 ## **[[PosSharp.Abstractions]]**
 - **Interfaces**
-  - [[PosSharp.Abstractions.IUposDevice]]
-  - [[PosSharp.Abstractions.IUposMediator]]
-  - [[PosSharp.Abstractions.IUposEventSink]]
+  - [[IUposDevice|PosSharp.Abstractions.IUposDevice]]
+  - [[IUposMediator|PosSharp.Abstractions.IUposMediator]]
+  - [[IUposEventSink|PosSharp.Abstractions.IUposEventSink]]
 - **Classes**
-  - [[PosSharp.Abstractions.OposCodes]]
-  - [[PosSharp.Abstractions.UposCapabilities]]
-  - [[PosSharp.Abstractions.UposCommandResult]]
-  - [[PosSharp.Abstractions.UposCommonCodes]]
-  - [[PosSharp.Abstractions.UposException]]
+  - [[OposCodes|PosSharp.Abstractions.OposCodes]]
+  - [[UposCapabilities|PosSharp.Abstractions.UposCapabilities]]
+  - [[UposCommandResult|PosSharp.Abstractions.UposCommandResult]]
+  - [[UposCommonCodes|PosSharp.Abstractions.UposCommonCodes]]
+  - [[UposException|PosSharp.Abstractions.UposException]]
 - **Events**
-  - [[PosSharp.Abstractions.UposDataEventArgs]]
-  - [[PosSharp.Abstractions.UposErrorEventArgs]]
-  - [[PosSharp.Abstractions.UposStatusUpdateEventArgs]]
-  - [[PosSharp.Abstractions.UposOutputCompleteEventArgs]]
-  - [[PosSharp.Abstractions.UposDirectIoEventArgs]]
+  - [[UposDataEventArgs|PosSharp.Abstractions.UposDataEventArgs]]
+  - [[UposErrorEventArgs|PosSharp.Abstractions.UposErrorEventArgs]]
+  - [[UposStatusUpdateEventArgs|PosSharp.Abstractions.UposStatusUpdateEventArgs]]
+  - [[UposOutputCompleteEventArgs|PosSharp.Abstractions.UposOutputCompleteEventArgs]]
+  - [[UposDirectIoEventArgs|PosSharp.Abstractions.UposDirectIoEventArgs]]
 - **Enums & Constants**
-  - [[PosSharp.Abstractions.ControlState]]
-  - [[PosSharp.Abstractions.PowerState]]
-  - [[PosSharp.Abstractions.UposErrorCode]]
-  - [[PosSharp.Abstractions.HealthCheckLevel]]
+  - [[ControlState|PosSharp.Abstractions.ControlState]]
+  - [[PowerState|PosSharp.Abstractions.PowerState]]
+  - [[UposErrorCode|PosSharp.Abstractions.UposErrorCode]]
+  - [[HealthCheckLevel|PosSharp.Abstractions.HealthCheckLevel]]
 
 ## **[[PosSharp.Core]]**
 - **Lifecycle Management**
-  - [[PosSharp.Core.Lifecycle.UposLifecycleManager]]
-  - [[PosSharp.Core.Lifecycle.StandardLifecycleHandler]]
-  - [[PosSharp.Core.Lifecycle.IUposLifecycleHandler]]
+  - [[UposLifecycleManager|PosSharp.Core.Lifecycle.UposLifecycleManager]]
+  - [[StandardLifecycleHandler|PosSharp.Core.Lifecycle.StandardLifecycleHandler]]
+  - [[IUposLifecycleHandler|PosSharp.Core.Lifecycle.IUposLifecycleHandler]]
 - **Base Components**
-  - [[PosSharp.Core.UposDeviceBase]]
-  - [[PosSharp.Core.UposMediator]]
-  - [[PosSharp.Core.UposMediatorExtensions]]
-  - [[PosSharp.Core.AtomicState_Generic]]
-  - [[PosSharp.Core.MediatorSnapshot]]
+  - [[UposDeviceBase|PosSharp.Core.UposDeviceBase]]
+  - [[UposMediator|PosSharp.Core.UposMediator]]
+  - [[UposMediatorExtensions|PosSharp.Core.UposMediatorExtensions]]
+  - [[AtomicState<T>|PosSharp.Core.AtomicState_Generic]]
+  - [[MediatorSnapshot|PosSharp.Core.MediatorSnapshot]]
 - **Exceptions**
-  - [[PosSharp.Core.UposStateException]]
+  - [[UposStateException|PosSharp.Core.UposStateException]]
