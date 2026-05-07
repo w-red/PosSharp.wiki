@@ -32,7 +32,7 @@
   - [[UposDeviceBase|PosSharp.Core.UposDeviceBase]]
   - [[UposMediator|PosSharp.Core.UposMediator]]
   - [[UposMediatorExtensions|PosSharp.Core.UposMediatorExtensions]]
-  - [[AtomicState<T>|PosSharp.Core.AtomicState_Generic]]
+  - [[AtomicState|PosSharp.Core.AtomicState_Generic]]
   - [[MediatorSnapshot|PosSharp.Core.MediatorSnapshot]]
 - **Exceptions**
   - [[UposStateException|PosSharp.Core.UposStateException]]
