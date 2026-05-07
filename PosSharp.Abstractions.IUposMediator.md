@@ -22,7 +22,7 @@ R3.ReadOnlyReactiveProperty<string> CheckHealthText { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.CurrentState'></a>
 
@@ -48,7 +48,7 @@ R3.ReadOnlyReactiveProperty<int> DataCount { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.IsBusy'></a>
 
@@ -61,7 +61,7 @@ R3.ReadOnlyReactiveProperty<bool> IsBusy { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.IsBusyValue'></a>
 
@@ -87,7 +87,7 @@ R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.UposErrorCode> LastError { get
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.LastErrorExtended'></a>
 
@@ -100,7 +100,7 @@ R3.ReadOnlyReactiveProperty<int> LastErrorExtended { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.PowerState'></a>
 
@@ -113,7 +113,7 @@ R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.PowerState> PowerState { get; 
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PowerState](PosSharp.Abstractions.PowerState.md 'PosSharp.Abstractions.PowerState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PowerState](PosSharp.Abstractions.PowerState.md 'PosSharp.Abstractions.PowerState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposMediator.State'></a>
 
@@ -126,12 +126,12 @@ R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.ControlState> State { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[ControlState](PosSharp.Abstractions.ControlState.md 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[ControlState](PosSharp.Abstractions.ControlState.md 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 ### Methods
 
 <a name='PosSharp.Abstractions.IUposMediator.BeginOperation()'></a>
 
-## IUposMediator.BeginOperation\(\) Method
+## IUposMediator.BeginOperation() Method
 
 Begins a device operation, setting the [IsBusy](PosSharp.Abstractions.IUposMediator.md#PosSharp.Abstractions.IUposMediator.IsBusy 'PosSharp.Abstractions.IUposMediator.IsBusy') property to true.
             Returns a disposable that automatically resets the busy state when disposed.
@@ -146,7 +146,7 @@ A disposable to end the operation.
 
 <a name='PosSharp.Abstractions.IUposMediator.ReportError(PosSharp.Abstractions.UposErrorCode,int)'></a>
 
-## IUposMediator.ReportError\(UposErrorCode, int\) Method
+## IUposMediator.ReportError(UposErrorCode, int) Method
 
 Reports an error encountered by the device.
 
@@ -169,7 +169,7 @@ The optional extended error code.
 
 <a name='PosSharp.Abstractions.IUposMediator.SetBusy(bool)'></a>
 
-## IUposMediator.SetBusy\(bool\) Method
+## IUposMediator.SetBusy(bool) Method
 
 Sets the busy status of the device.
 
@@ -186,7 +186,7 @@ True if busy; otherwise, false.
 
 <a name='PosSharp.Abstractions.IUposMediator.UpdateCheckHealthText(string)'></a>
 
-## IUposMediator.UpdateCheckHealthText\(string\) Method
+## IUposMediator.UpdateCheckHealthText(string) Method
 
 Updates the health check text.
 
@@ -203,7 +203,7 @@ The result text.
 
 <a name='PosSharp.Abstractions.IUposMediator.UpdateDataCount(int)'></a>
 
-## IUposMediator.UpdateDataCount\(int\) Method
+## IUposMediator.UpdateDataCount(int) Method
 
 Updates the count of queued data events.
 
@@ -220,7 +220,7 @@ The new count.
 
 <a name='PosSharp.Abstractions.IUposMediator.UpdatePowerState(PosSharp.Abstractions.PowerState)'></a>
 
-## IUposMediator.UpdatePowerState\(PowerState\) Method
+## IUposMediator.UpdatePowerState(PowerState) Method
 
 Updates the current power state.
 
@@ -237,7 +237,7 @@ The new power state.
 
 <a name='PosSharp.Abstractions.IUposMediator.UpdateState(PosSharp.Abstractions.ControlState)'></a>
 
-## IUposMediator.UpdateState\(ControlState\) Method
+## IUposMediator.UpdateState(ControlState) Method
 
 Updates the current state of the device.
 
@@ -251,3 +251,4 @@ void UpdateState(PosSharp.Abstractions.ControlState state);
 `state` [ControlState](PosSharp.Abstractions.ControlState.md 'PosSharp.Abstractions.ControlState')
 
 The new state.
+

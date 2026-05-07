@@ -15,7 +15,7 @@ Derived
 
 <a name='PosSharp.Core.Lifecycle.IUposLifecycleHandler.ValidateTransition(PosSharp.Abstractions.ControlState,PosSharp.Abstractions.ControlState)'></a>
 
-## IUposLifecycleHandler.ValidateTransition\(ControlState, ControlState\) Method
+## IUposLifecycleHandler.ValidateTransition(ControlState, ControlState) Method
 
 Validates whether a transition to a specific state is allowed from the current state.
 
@@ -43,7 +43,7 @@ Thrown if the transition is invalid.
 
 <a name='PosSharp.Core.Lifecycle.IUposLifecycleHandler.VerifyState(PosSharp.Abstractions.ControlState,PosSharp.Abstractions.ControlState)'></a>
 
-## IUposLifecycleHandler.VerifyState\(ControlState, ControlState\) Method
+## IUposLifecycleHandler.VerifyState(ControlState, ControlState) Method
 
 Validates whether an operation is allowed in the current state.
 
@@ -68,3 +68,4 @@ The minimum state required for the operation.
 
 [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException')  
 Thrown if the current state does not meet requirements.
+

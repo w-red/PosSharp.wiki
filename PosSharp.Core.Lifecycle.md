@@ -14,3 +14,4 @@
 | Name | Description |
 | :--- | :--- |
 | [IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler.md 'PosSharp.Core.Lifecycle.IUposLifecycleHandler') | Defines rules for UPOS device state transitions. |
+

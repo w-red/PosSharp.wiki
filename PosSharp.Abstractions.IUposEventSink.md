@@ -20,7 +20,7 @@ R3.Observable<PosSharp.Abstractions.UposDataEventArgs> DataEvents { get; }
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposDataEventArgs](PosSharp.Abstractions.UposDataEventArgs.md 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposDataEventArgs](PosSharp.Abstractions.UposDataEventArgs.md 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposEventSink.DirectIoEvents'></a>
 
@@ -33,7 +33,7 @@ R3.Observable<PosSharp.Abstractions.UposDirectIoEventArgs> DirectIoEvents { get;
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposDirectIoEventArgs](PosSharp.Abstractions.UposDirectIoEventArgs.md 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposDirectIoEventArgs](PosSharp.Abstractions.UposDirectIoEventArgs.md 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposEventSink.ErrorEvents'></a>
 
@@ -46,7 +46,7 @@ R3.Observable<PosSharp.Abstractions.UposErrorEventArgs> ErrorEvents { get; }
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposErrorEventArgs](PosSharp.Abstractions.UposErrorEventArgs.md 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposErrorEventArgs](PosSharp.Abstractions.UposErrorEventArgs.md 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposEventSink.OutputCompleteEvents'></a>
 
@@ -59,7 +59,7 @@ R3.Observable<PosSharp.Abstractions.UposOutputCompleteEventArgs> OutputCompleteE
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposOutputCompleteEventArgs](PosSharp.Abstractions.UposOutputCompleteEventArgs.md 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposOutputCompleteEventArgs](PosSharp.Abstractions.UposOutputCompleteEventArgs.md 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposEventSink.StatusUpdateEvents'></a>
 
@@ -72,4 +72,5 @@ R3.Observable<PosSharp.Abstractions.UposStatusUpdateEventArgs> StatusUpdateEvent
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs.md 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs.md 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
+

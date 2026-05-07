@@ -36,3 +36,4 @@
   - [[MediatorSnapshot|PosSharp.Core.MediatorSnapshot]]
 - **Exceptions**
   - [[UposStateException|PosSharp.Core.UposStateException]]
+

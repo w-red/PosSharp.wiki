@@ -26,3 +26,4 @@ Basic power reporting is supported.
 `Advanced` 2
 
 Advanced power reporting is supported.
+

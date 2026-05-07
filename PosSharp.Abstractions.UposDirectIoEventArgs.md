@@ -13,7 +13,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Abstractions.UposDirectIoEventArgs.UposDirectIoEventArgs(int,int,object)'></a>
 
-## UposDirectIoEventArgs\(int, int, object\) Constructor
+## UposDirectIoEventArgs(int, int, object) Constructor
 
 Represents arguments for a DirectIOEvent.
 
@@ -73,3 +73,4 @@ public object? Object { get; }
 
 #### Property Value
 [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object')
+

@@ -13,7 +13,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Abstractions.UposErrorEventArgs.UposErrorEventArgs(PosSharp.Abstractions.UposErrorCode,int,PosSharp.Abstractions.UposErrorLocus,PosSharp.Abstractions.UposErrorResponse)'></a>
 
-## UposErrorEventArgs\(UposErrorCode, int, UposErrorLocus, UposErrorResponse\) Constructor
+## UposErrorEventArgs(UposErrorCode, int, UposErrorLocus, UposErrorResponse) Constructor
 
 Represents arguments for an ErrorEvent.
 
@@ -90,3 +90,4 @@ public int ExtendedErrorCode { get; }
 
 #### Property Value
 [System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')
+

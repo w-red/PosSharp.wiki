@@ -14,7 +14,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.UposLifecycleManager(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler)'></a>
 
-## UposLifecycleManager\(IUposMediator, IUposLifecycleHandler\) Constructor
+## UposLifecycleManager(IUposMediator, IUposLifecycleHandler) Constructor
 
 Manages the lifecycle of a UPOS device by coordinating state transitions.
 
@@ -52,7 +52,7 @@ public bool IsStateVerificationEnabled { get; set; }
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostClaim()'></a>
 
-## UposLifecycleManager.PostClaim\(\) Method
+## UposLifecycleManager.PostClaim() Method
 
 Updates state after claiming the device.
 
@@ -62,7 +62,7 @@ public void PostClaim();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostClose()'></a>
 
-## UposLifecycleManager.PostClose\(\) Method
+## UposLifecycleManager.PostClose() Method
 
 Updates state after closing the device.
 
@@ -72,7 +72,7 @@ public void PostClose();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostDisable()'></a>
 
-## UposLifecycleManager.PostDisable\(\) Method
+## UposLifecycleManager.PostDisable() Method
 
 Updates state after disabling the device.
 
@@ -82,7 +82,7 @@ public void PostDisable();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostEnable()'></a>
 
-## UposLifecycleManager.PostEnable\(\) Method
+## UposLifecycleManager.PostEnable() Method
 
 Updates state after enabling the device.
 
@@ -92,7 +92,7 @@ public void PostEnable();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostOpen()'></a>
 
-## UposLifecycleManager.PostOpen\(\) Method
+## UposLifecycleManager.PostOpen() Method
 
 Updates state after opening the device.
 
@@ -102,7 +102,7 @@ public void PostOpen();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PostRelease()'></a>
 
-## UposLifecycleManager.PostRelease\(\) Method
+## UposLifecycleManager.PostRelease() Method
 
 Updates state after releasing the device.
 
@@ -112,7 +112,7 @@ public void PostRelease();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreClaim()'></a>
 
-## UposLifecycleManager.PreClaim\(\) Method
+## UposLifecycleManager.PreClaim() Method
 
 Validates requirements before claiming the device.
 
@@ -122,7 +122,7 @@ public void PreClaim();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreClose()'></a>
 
-## UposLifecycleManager.PreClose\(\) Method
+## UposLifecycleManager.PreClose() Method
 
 Validates requirements before closing the device.
 
@@ -132,7 +132,7 @@ public void PreClose();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreDisable()'></a>
 
-## UposLifecycleManager.PreDisable\(\) Method
+## UposLifecycleManager.PreDisable() Method
 
 Validates requirements before disabling the device.
 
@@ -142,7 +142,7 @@ public void PreDisable();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreEnable()'></a>
 
-## UposLifecycleManager.PreEnable\(\) Method
+## UposLifecycleManager.PreEnable() Method
 
 Validates requirements before enabling the device.
 
@@ -152,7 +152,7 @@ public void PreEnable();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreOpen()'></a>
 
-## UposLifecycleManager.PreOpen\(\) Method
+## UposLifecycleManager.PreOpen() Method
 
 Validates requirements before opening the device.
 
@@ -162,7 +162,7 @@ public void PreOpen();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.PreRelease()'></a>
 
-## UposLifecycleManager.PreRelease\(\) Method
+## UposLifecycleManager.PreRelease() Method
 
 Validates requirements before releasing the device.
 
@@ -172,7 +172,7 @@ public void PreRelease();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.Reset()'></a>
 
-## UposLifecycleManager.Reset\(\) Method
+## UposLifecycleManager.Reset() Method
 
 Resets the device to the closed state.
 
@@ -182,7 +182,7 @@ public void Reset();
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.TransitionTo(PosSharp.Abstractions.ControlState)'></a>
 
-## UposLifecycleManager.TransitionTo\(ControlState\) Method
+## UposLifecycleManager.TransitionTo(ControlState) Method
 
 Transitions the device to the specified state.
 
@@ -199,7 +199,7 @@ The target state.
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState)'></a>
 
-## UposLifecycleManager.VerifyState\(ControlState\) Method
+## UposLifecycleManager.VerifyState(ControlState) Method
 
 Verifies that the device is in the required state.
 
@@ -216,7 +216,7 @@ The required state.
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[])'></a>
 
-## UposLifecycleManager.VerifyState\(ControlState\[\]\) Method
+## UposLifecycleManager.VerifyState(ControlState[]) Method
 
 Verifies that the device is in one of the allowed states.
 
@@ -227,7 +227,7 @@ public void VerifyState(params PosSharp.Abstractions.ControlState[] allowedState
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[]).allowedStates'></a>
 
-`allowedStates` [PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[\[\]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
+`allowedStates` [PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[[]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
 
 The allowed states.
 
@@ -235,3 +235,4 @@ The allowed states.
 
 [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException')  
 Thrown when verification fails.
+

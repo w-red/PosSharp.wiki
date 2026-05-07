@@ -38,3 +38,4 @@ The device is powered on but offline.
 `OffOffline` 2004
 
 The device is powered off and offline.
+

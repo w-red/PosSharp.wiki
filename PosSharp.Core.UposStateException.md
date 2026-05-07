@@ -13,7 +13,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode)'></a>
 
-## UposStateException\(ControlState, IReadOnlyList\<ControlState\>, UposErrorCode\) Constructor
+## UposStateException(ControlState, IReadOnlyList<ControlState>, UposErrorCode) Constructor
 
 Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException') class.
 
@@ -30,7 +30,7 @@ The current state of the device.
 
 <a name='PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode).allowedStates'></a>
 
-`allowedStates` [System.Collections.Generic.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList\`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList\`1')
+`allowedStates` [System.Collections.Generic.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList`1')
 
 The states that would have been valid for the operation.
 
@@ -42,7 +42,7 @@ The UPOS error code associated with this state exception.
 
 <a name='PosSharp.Core.UposStateException.UposStateException(string,PosSharp.Abstractions.UposErrorCode)'></a>
 
-## UposStateException\(string, UposErrorCode\) Constructor
+## UposStateException(string, UposErrorCode) Constructor
 
 Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException') class.
 
@@ -75,7 +75,7 @@ public System.Collections.Generic.IReadOnlyList<PosSharp.Abstractions.ControlSta
 ```
 
 #### Property Value
-[System.Collections.Generic.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList\`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList\`1')
+[System.Collections.Generic.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System.Collections.Generic.IReadOnlyList`1')
 
 <a name='PosSharp.Core.UposStateException.CurrentState'></a>
 
@@ -102,3 +102,4 @@ public PosSharp.Abstractions.UposErrorCode ErrorCode { get; }
 
 #### Property Value
 [PosSharp.Abstractions.UposErrorCode](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerrorcode 'PosSharp.Abstractions.UposErrorCode')
+

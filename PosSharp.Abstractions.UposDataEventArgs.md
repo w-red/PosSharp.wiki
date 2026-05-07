@@ -13,7 +13,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Abstractions.UposDataEventArgs.UposDataEventArgs(int)'></a>
 
-## UposDataEventArgs\(int\) Constructor
+## UposDataEventArgs(int) Constructor
 
 Represents arguments for a DataEvent.
 
@@ -39,3 +39,4 @@ public int Status { get; }
 
 #### Property Value
 [System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')
+

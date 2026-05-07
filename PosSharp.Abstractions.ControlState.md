@@ -44,3 +44,4 @@ The device is currently executing an operation.
 `Error` 5
 
 The device has encountered an unrecoverable error.
+

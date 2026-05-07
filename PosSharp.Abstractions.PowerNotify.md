@@ -20,3 +20,4 @@ Power notification is disabled.
 `Enabled` 1
 
 Power notification is enabled.
+

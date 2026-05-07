@@ -17,7 +17,7 @@ Initializes a new instance of the [UposCapabilities](PosSharp.Abstractions.UposC
 
 <a name='PosSharp.Abstractions.UposCapabilities.UposCapabilities(System.Collections.Generic.IDictionary_string,object_)'></a>
 
-## UposCapabilities\(IDictionary\<string,object\>\) Constructor
+## UposCapabilities(IDictionary<string,object>) Constructor
 
 Represents a set of frozen device capabilities for high-performance lookup.
 Used to store static device information that does not change after initialization.
@@ -29,7 +29,7 @@ public UposCapabilities(System.Collections.Generic.IDictionary<string,object> ca
 
 <a name='PosSharp.Abstractions.UposCapabilities.UposCapabilities(System.Collections.Generic.IDictionary_string,object_).capabilities'></a>
 
-`capabilities` [System.Collections.Generic.IDictionary&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[,](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')[System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')
+`capabilities` [System.Collections.Generic.IDictionary&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[,](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')[System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')
 
 The dictionary of capabilities to freeze.
 
@@ -53,7 +53,7 @@ public static PosSharp.Abstractions.UposCapabilities Empty { get; }
 
 <a name='PosSharp.Abstractions.UposCapabilities.As_T_(string,T)'></a>
 
-## UposCapabilities.As\<T\>\(string, T\) Method
+## UposCapabilities.As<T>(string, T) Method
 
 Gets a capability value by its key.
 
@@ -77,17 +77,17 @@ The key of the capability.
 
 <a name='PosSharp.Abstractions.UposCapabilities.As_T_(string,T).defaultValue'></a>
 
-`defaultValue` [T](PosSharp.Abstractions.UposCapabilities.md#PosSharp.Abstractions.UposCapabilities.As_T_(string,T).T 'PosSharp.Abstractions.UposCapabilities.As\<T\>\(string, T\).T')
+`defaultValue` [T](PosSharp.Abstractions.UposCapabilities.md#PosSharp.Abstractions.UposCapabilities.As_T_(string,T).T 'PosSharp.Abstractions.UposCapabilities.As<T>(string, T).T')
 
 The value to return if the key is not found.
 
 #### Returns
-[T](PosSharp.Abstractions.UposCapabilities.md#PosSharp.Abstractions.UposCapabilities.As_T_(string,T).T 'PosSharp.Abstractions.UposCapabilities.As\<T\>\(string, T\).T')  
+[T](PosSharp.Abstractions.UposCapabilities.md#PosSharp.Abstractions.UposCapabilities.As_T_(string,T).T 'PosSharp.Abstractions.UposCapabilities.As<T>(string, T).T')  
 The capability value or the default value.
 
 <a name='PosSharp.Abstractions.UposCapabilities.AsString(string,string)'></a>
 
-## UposCapabilities.AsString\(string, string\) Method
+## UposCapabilities.AsString(string, string) Method
 
 Gets a string capability value.
 
@@ -109,7 +109,7 @@ The string value.
 
 <a name='PosSharp.Abstractions.UposCapabilities.AsInt(string,int)'></a>
 
-## UposCapabilities.AsInt\(string, int\) Method
+## UposCapabilities.AsInt(string, int) Method
 
 Gets an integer capability value.
 
@@ -131,7 +131,7 @@ The integer value.
 
 <a name='PosSharp.Abstractions.UposCapabilities.AsBool(string,bool)'></a>
 
-## UposCapabilities.AsBool\(string, bool\) Method
+## UposCapabilities.AsBool(string, bool) Method
 
 Gets a boolean capability value.
 
@@ -150,3 +150,4 @@ The value to return if the key is not found.
 #### Returns
 [System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')  
 The boolean value.
+

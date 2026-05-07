@@ -38,3 +38,4 @@
 | [UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode') | Represents standard UPOS result codes. |
 | [UposErrorLocus](PosSharp.Abstractions.UposErrorLocus.md 'PosSharp.Abstractions.UposErrorLocus') | Specifies the locus of a device error. |
 | [UposErrorResponse](PosSharp.Abstractions.UposErrorResponse.md 'PosSharp.Abstractions.UposErrorResponse') | Specifies the response to a device error. |
+

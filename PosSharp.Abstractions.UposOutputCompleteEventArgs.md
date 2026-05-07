@@ -13,7 +13,7 @@ Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.
 
 <a name='PosSharp.Abstractions.UposOutputCompleteEventArgs.UposOutputCompleteEventArgs(int)'></a>
 
-## UposOutputCompleteEventArgs\(int\) Constructor
+## UposOutputCompleteEventArgs(int) Constructor
 
 Represents arguments for an OutputCompleteEvent.
 
@@ -39,3 +39,4 @@ public int OutputId { get; }
 
 #### Property Value
 [System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')
+

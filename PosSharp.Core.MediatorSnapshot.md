@@ -27,3 +27,4 @@ Gets the default initial state.
 ```csharp
 public static PosSharp.Core.MediatorSnapshot Initial { get; }
 ```
+

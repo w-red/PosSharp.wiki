@@ -16,3 +16,4 @@ Derived
 &#8627; [UposErrorEventArgs](PosSharp.Abstractions.UposErrorEventArgs.md 'PosSharp.Abstractions.UposErrorEventArgs')  
 &#8627; [UposOutputCompleteEventArgs](PosSharp.Abstractions.UposOutputCompleteEventArgs.md 'PosSharp.Abstractions.UposOutputCompleteEventArgs')  
 &#8627; [UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs.md 'PosSharp.Abstractions.UposStatusUpdateEventArgs')
+

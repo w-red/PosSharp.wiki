@@ -10,12 +10,12 @@ public sealed record UposCommandResult : System.IEquatable<PosSharp.Abstractions
 
 Inheritance [System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object') &#129106; UposCommandResult
 
-Implements [System.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System.IEquatable\`1')[UposCommandResult](PosSharp.Abstractions.UposCommandResult.md 'PosSharp.Abstractions.UposCommandResult')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System.IEquatable\`1')
+Implements [System.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System.IEquatable`1')[UposCommandResult](PosSharp.Abstractions.UposCommandResult.md 'PosSharp.Abstractions.UposCommandResult')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System.IEquatable`1')
 ### Constructors
 
 <a name='PosSharp.Abstractions.UposCommandResult.UposCommandResult(PosSharp.Abstractions.UposErrorCode,int)'></a>
 
-## UposCommandResult\(UposErrorCode, int\) Constructor
+## UposCommandResult(UposErrorCode, int) Constructor
 
 Represents the result of a UPOS command execution.
 
@@ -88,3 +88,4 @@ public PosSharp.Abstractions.UposErrorCode ResultCode { get; init; }
 
 #### Property Value
 [UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode')
+

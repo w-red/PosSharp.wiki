@@ -16,7 +16,7 @@ Initializes a new instance of the [UposException](PosSharp.Abstractions.UposExce
 
 <a name='PosSharp.Abstractions.UposException.UposException(string,PosSharp.Abstractions.UposErrorCode,int)'></a>
 
-## UposException\(string, UposErrorCode, int\) Constructor
+## UposException(string, UposErrorCode, int) Constructor
 
 Exception thrown when a UPOS operation fails with a specific result code.
 
@@ -72,3 +72,4 @@ public int ExtendedErrorCode { get; }
 
 #### Property Value
 [System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')
+

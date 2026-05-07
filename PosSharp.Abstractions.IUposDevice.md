@@ -54,7 +54,7 @@ PosSharp.Abstractions.PowerReporting CapPowerReporting { get; }
 
 ## IUposDevice.CheckHealthText Property
 
-Gets a text description of the results of the last [CheckHealthAsync\(HealthCheckLevel, CancellationToken\)](PosSharp.Abstractions.IUposDevice.md#PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync\(PosSharp.Abstractions.HealthCheckLevel, System.Threading.CancellationToken\)') call.
+Gets a text description of the results of the last [CheckHealthAsync(HealthCheckLevel, CancellationToken)](PosSharp.Abstractions.IUposDevice.md#PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel, System.Threading.CancellationToken)') call.
 
 ```csharp
 string CheckHealthText { get; }
@@ -93,14 +93,14 @@ bool DataEventEnabled { get; set; }
 
 ## IUposDevice.DataEventEnabledProperty Property
 
-Gets a value indicating whether data event notification is enabled \(Reactive\).
+Gets a value indicating whether data event notification is enabled (Reactive).
 
 ```csharp
 R3.ReadOnlyReactiveProperty<bool> DataEventEnabledProperty { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.DataEvents'></a>
 
@@ -113,7 +113,7 @@ R3.Observable<PosSharp.Abstractions.UposDataEventArgs> DataEvents { get; }
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposDataEventArgs](PosSharp.Abstractions.UposDataEventArgs.md 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposDataEventArgs](PosSharp.Abstractions.UposDataEventArgs.md 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.DeviceDescription'></a>
 
@@ -152,7 +152,7 @@ R3.Observable<PosSharp.Abstractions.UposDirectIoEventArgs> DirectIoEvents { get;
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposDirectIoEventArgs](PosSharp.Abstractions.UposDirectIoEventArgs.md 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposDirectIoEventArgs](PosSharp.Abstractions.UposDirectIoEventArgs.md 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.ErrorEvents'></a>
 
@@ -165,7 +165,7 @@ R3.Observable<PosSharp.Abstractions.UposErrorEventArgs> ErrorEvents { get; }
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposErrorEventArgs](PosSharp.Abstractions.UposErrorEventArgs.md 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposErrorEventArgs](PosSharp.Abstractions.UposErrorEventArgs.md 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.IsBusy'></a>
 
@@ -178,13 +178,13 @@ R3.ReadOnlyReactiveProperty<bool> IsBusy { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.IsBusyValue'></a>
 
 ## IUposDevice.IsBusyValue Property
 
-Gets a value indicating whether the device is currently processing an operation \(Synchronous\).
+Gets a value indicating whether the device is currently processing an operation (Synchronous).
 
 ```csharp
 bool IsBusyValue { get; }
@@ -243,7 +243,7 @@ R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.UposErrorCode> LastError { get
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[UposErrorCode](PosSharp.Abstractions.UposErrorCode.md 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.OutputCompleteEvents'></a>
 
@@ -256,7 +256,7 @@ R3.Observable<PosSharp.Abstractions.UposOutputCompleteEventArgs> OutputCompleteE
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposOutputCompleteEventArgs](PosSharp.Abstractions.UposOutputCompleteEventArgs.md 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposOutputCompleteEventArgs](PosSharp.Abstractions.UposOutputCompleteEventArgs.md 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.PowerNotify'></a>
 
@@ -334,7 +334,7 @@ R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.ControlState> State { get; }
 ```
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[ControlState](PosSharp.Abstractions.ControlState.md 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[ControlState](PosSharp.Abstractions.ControlState.md 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Abstractions.IUposDevice.StatusUpdateEvents'></a>
 
@@ -347,12 +347,12 @@ R3.Observable<PosSharp.Abstractions.UposStatusUpdateEventArgs> StatusUpdateEvent
 ```
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs.md 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs.md 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 ### Methods
 
 <a name='PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)'></a>
 
-## IUposDevice.CheckHealthAsync\(HealthCheckLevel, CancellationToken\) Method
+## IUposDevice.CheckHealthAsync(HealthCheckLevel, CancellationToken) Method
 
 Tests the health of the device.
 
@@ -379,7 +379,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.ClaimAsync(int,System.Threading.CancellationToken)'></a>
 
-## IUposDevice.ClaimAsync\(int, CancellationToken\) Method
+## IUposDevice.ClaimAsync(int, CancellationToken) Method
 
 Claims exclusive access to the device.
 
@@ -406,7 +406,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.ClearInputAsync(System.Threading.CancellationToken)'></a>
 
-## IUposDevice.ClearInputAsync\(CancellationToken\) Method
+## IUposDevice.ClearInputAsync(CancellationToken) Method
 
 Clears all pending input data.
 
@@ -427,7 +427,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.ClearOutputAsync(System.Threading.CancellationToken)'></a>
 
-## IUposDevice.ClearOutputAsync\(CancellationToken\) Method
+## IUposDevice.ClearOutputAsync(CancellationToken) Method
 
 Clears all pending buffered output data.
 
@@ -448,7 +448,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.CloseAsync(System.Threading.CancellationToken)'></a>
 
-## IUposDevice.CloseAsync\(CancellationToken\) Method
+## IUposDevice.CloseAsync(CancellationToken) Method
 
 Closes communication with the device.
 
@@ -469,7 +469,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.DirectIOAsync(int,int,object,System.Threading.CancellationToken)'></a>
 
-## IUposDevice.DirectIOAsync\(int, int, object, CancellationToken\) Method
+## IUposDevice.DirectIOAsync(int, int, object, CancellationToken) Method
 
 Sends a direct command to the device.
 
@@ -508,7 +508,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.OpenAsync(System.Threading.CancellationToken)'></a>
 
-## IUposDevice.OpenAsync\(CancellationToken\) Method
+## IUposDevice.OpenAsync(CancellationToken) Method
 
 Attempts to open the device for communication.
 
@@ -529,7 +529,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.ReleaseAsync(System.Threading.CancellationToken)'></a>
 
-## IUposDevice.ReleaseAsync\(CancellationToken\) Method
+## IUposDevice.ReleaseAsync(CancellationToken) Method
 
 Releases exclusive access to the device.
 
@@ -550,7 +550,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Abstractions.IUposDevice.SetEnabledAsync(bool,System.Threading.CancellationToken)'></a>
 
-## IUposDevice.SetEnabledAsync\(bool, CancellationToken\) Method
+## IUposDevice.SetEnabledAsync(bool, CancellationToken) Method
 
 Enables or disables the device.
 
@@ -574,3 +574,4 @@ A token to cancel the operation.
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
 A task representing the asynchronous operation.
+

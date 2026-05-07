@@ -26,3 +26,4 @@ The error should be ignored.
 `Clear` 2
 
 The error should be reported as clear.
+

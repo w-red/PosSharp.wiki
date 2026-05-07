@@ -5,7 +5,7 @@
 A reactive implementation of the UPOS mediator.
 
 ### Remarks
-The `UposMediator` utilizes [AtomicState\<TState\>](PosSharp.Core.AtomicState_Generic.md) for its internal state management. This ensures that state transitions \(e.g., changing the device state or busy status\) are performed atomically and thread-safely without the need for manual locking.
+The `UposMediator` utilizes [AtomicState<TState>](PosSharp.Core.AtomicState_Generic.md) for its internal state management. This ensures that state transitions (e.g., changing the device state or busy status) are performed atomically and thread-safely without the need for manual locking.
 
 ```csharp
 public class UposMediator : PosSharp.Abstractions.IUposMediator, System.IDisposable
@@ -18,7 +18,7 @@ Implements [PosSharp.Abstractions.IUposMediator](https://learn.microsoft.com/en-
 
 <a name='PosSharp.Core.UposMediator.UposMediator()'></a>
 
-## UposMediator\(\) Constructor
+## UposMediator() Constructor
 
 Initializes a new instance of the [UposMediator](PosSharp.Core.UposMediator.md 'PosSharp.Core.UposMediator') class.
 
@@ -40,7 +40,7 @@ public virtual R3.ReadOnlyReactiveProperty<string> CheckHealthText { get; }
 Implements [CheckHealthText](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.checkhealthtext 'PosSharp.Abstractions.IUposMediator.CheckHealthText')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.CurrentState'></a>
 
@@ -83,7 +83,7 @@ public virtual R3.ReadOnlyReactiveProperty<int> DataCount { get; }
 Implements [DataCount](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.datacount 'PosSharp.Abstractions.IUposMediator.DataCount')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.DataCountInternal'></a>
 
@@ -111,7 +111,7 @@ public virtual R3.ReadOnlyReactiveProperty<bool> IsBusy { get; }
 Implements [IsBusy](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.isbusy 'PosSharp.Abstractions.IUposMediator.IsBusy')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.IsBusyValue'></a>
 
@@ -141,7 +141,7 @@ public virtual R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.UposErrorCode> 
 Implements [LastError](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.lasterror 'PosSharp.Abstractions.IUposMediator.LastError')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PosSharp.Abstractions.UposErrorCode](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerrorcode 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PosSharp.Abstractions.UposErrorCode](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerrorcode 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.LastErrorExtended'></a>
 
@@ -156,7 +156,7 @@ public virtual R3.ReadOnlyReactiveProperty<int> LastErrorExtended { get; }
 Implements [LastErrorExtended](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.lasterrorextended 'PosSharp.Abstractions.IUposMediator.LastErrorExtended')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System.Int32')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.LastErrorExtendedInternal'></a>
 
@@ -197,7 +197,7 @@ public virtual R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.PowerState> Pow
 Implements [PowerState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.powerstate 'PosSharp.Abstractions.IUposMediator.PowerState')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PosSharp.Abstractions.PowerState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.powerstate 'PosSharp.Abstractions.PowerState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PosSharp.Abstractions.PowerState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.powerstate 'PosSharp.Abstractions.PowerState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposMediator.State'></a>
 
@@ -212,12 +212,12 @@ public virtual R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.ControlState> S
 Implements [State](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.state 'PosSharp.Abstractions.IUposMediator.State')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 ### Methods
 
 <a name='PosSharp.Core.UposMediator.BeginOperation()'></a>
 
-## UposMediator.BeginOperation\(\) Method
+## UposMediator.BeginOperation() Method
 
 Begins a device operation, setting the [PosSharp.Abstractions.IUposMediator.IsBusy](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.isbusy 'PosSharp.Abstractions.IUposMediator.IsBusy') property to true.
             Returns a disposable that automatically resets the busy state when disposed.
@@ -226,7 +226,7 @@ Begins a device operation, setting the [PosSharp.Abstractions.IUposMediator.IsBu
 public virtual System.IDisposable BeginOperation();
 ```
 
-Implements [BeginOperation\(\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.beginoperation 'PosSharp.Abstractions.IUposMediator.BeginOperation')
+Implements [BeginOperation()](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.beginoperation 'PosSharp.Abstractions.IUposMediator.BeginOperation')
 
 #### Returns
 [System.IDisposable](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable 'System.IDisposable')  
@@ -234,7 +234,7 @@ A disposable to end the operation.
 
 <a name='PosSharp.Core.UposMediator.Dispose()'></a>
 
-## UposMediator.Dispose\(\) Method
+## UposMediator.Dispose() Method
 
 アンマネージ リソースの解放また�EリセチE��に関連付けられてぁE��アプリケーション定義のタスクを実行します、E
 
@@ -242,11 +242,11 @@ A disposable to end the operation.
 public void Dispose();
 ```
 
-Implements [Dispose\(\)](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable.dispose 'System.IDisposable.Dispose')
+Implements [Dispose()](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable.dispose 'System.IDisposable.Dispose')
 
 <a name='PosSharp.Core.UposMediator.Dispose(bool)'></a>
 
-## UposMediator.Dispose\(bool\) Method
+## UposMediator.Dispose(bool) Method
 
 Releases the unmanaged resources used by the [UposMediator](PosSharp.Core.UposMediator.md 'PosSharp.Core.UposMediator') and optionally releases the managed resources.
 
@@ -263,7 +263,7 @@ true to release both managed and unmanaged resources; false to release only unma
 
 <a name='PosSharp.Core.UposMediator.ReportError(PosSharp.Abstractions.UposErrorCode,int)'></a>
 
-## UposMediator.ReportError\(UposErrorCode, int\) Method
+## UposMediator.ReportError(UposErrorCode, int) Method
 
 Reports an error encountered by the device.
 
@@ -284,11 +284,11 @@ The error code.
 
 The optional extended error code.
 
-Implements [ReportError\(UposErrorCode, int\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.reporterror#possharp-abstractions-iuposmediator-reporterror(possharp-abstractions-uposerrorcode-system-int32) 'PosSharp.Abstractions.IUposMediator.ReportError\(PosSharp.Abstractions.UposErrorCode,System.Int32\)')
+Implements [ReportError(UposErrorCode, int)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.reporterror#possharp-abstractions-iuposmediator-reporterror(possharp-abstractions-uposerrorcode-system-int32) 'PosSharp.Abstractions.IUposMediator.ReportError(PosSharp.Abstractions.UposErrorCode,System.Int32)')
 
 <a name='PosSharp.Core.UposMediator.SetBusy(bool)'></a>
 
-## UposMediator.SetBusy\(bool\) Method
+## UposMediator.SetBusy(bool) Method
 
 Sets the busy status of the device.
 
@@ -303,11 +303,11 @@ public virtual void SetBusy(bool isBusy);
 
 True if busy; otherwise, false.
 
-Implements [SetBusy\(bool\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.setbusy#possharp-abstractions-iuposmediator-setbusy(system-boolean) 'PosSharp.Abstractions.IUposMediator.SetBusy\(System.Boolean\)')
+Implements [SetBusy(bool)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.setbusy#possharp-abstractions-iuposmediator-setbusy(system-boolean) 'PosSharp.Abstractions.IUposMediator.SetBusy(System.Boolean)')
 
 <a name='PosSharp.Core.UposMediator.TryAcquireBusyLock()'></a>
 
-## UposMediator.TryAcquireBusyLock\(\) Method
+## UposMediator.TryAcquireBusyLock() Method
 
 Tries to acquire the busy lock atomically.
 
@@ -321,7 +321,7 @@ True if the lock was acquired; otherwise, false.
 
 <a name='PosSharp.Core.UposMediator.UpdateCheckHealthText(string)'></a>
 
-## UposMediator.UpdateCheckHealthText\(string\) Method
+## UposMediator.UpdateCheckHealthText(string) Method
 
 Updates the health check text.
 
@@ -336,11 +336,11 @@ public virtual void UpdateCheckHealthText(string text);
 
 The result text.
 
-Implements [UpdateCheckHealthText\(string\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatecheckhealthtext#possharp-abstractions-iuposmediator-updatecheckhealthtext(system-string) 'PosSharp.Abstractions.IUposMediator.UpdateCheckHealthText\(System.String\)')
+Implements [UpdateCheckHealthText(string)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatecheckhealthtext#possharp-abstractions-iuposmediator-updatecheckhealthtext(system-string) 'PosSharp.Abstractions.IUposMediator.UpdateCheckHealthText(System.String)')
 
 <a name='PosSharp.Core.UposMediator.UpdateDataCount(int)'></a>
 
-## UposMediator.UpdateDataCount\(int\) Method
+## UposMediator.UpdateDataCount(int) Method
 
 Updates the count of queued data events.
 
@@ -355,11 +355,11 @@ public virtual void UpdateDataCount(int count);
 
 The new count.
 
-Implements [UpdateDataCount\(int\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatedatacount#possharp-abstractions-iuposmediator-updatedatacount(system-int32) 'PosSharp.Abstractions.IUposMediator.UpdateDataCount\(System.Int32\)')
+Implements [UpdateDataCount(int)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatedatacount#possharp-abstractions-iuposmediator-updatedatacount(system-int32) 'PosSharp.Abstractions.IUposMediator.UpdateDataCount(System.Int32)')
 
 <a name='PosSharp.Core.UposMediator.UpdatePowerState(PosSharp.Abstractions.PowerState)'></a>
 
-## UposMediator.UpdatePowerState\(PowerState\) Method
+## UposMediator.UpdatePowerState(PowerState) Method
 
 Updates the current power state.
 
@@ -374,11 +374,11 @@ public virtual void UpdatePowerState(PosSharp.Abstractions.PowerState powerState
 
 The new power state.
 
-Implements [UpdatePowerState\(PowerState\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatepowerstate#possharp-abstractions-iuposmediator-updatepowerstate(possharp-abstractions-powerstate) 'PosSharp.Abstractions.IUposMediator.UpdatePowerState\(PosSharp.Abstractions.PowerState\)')
+Implements [UpdatePowerState(PowerState)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatepowerstate#possharp-abstractions-iuposmediator-updatepowerstate(possharp-abstractions-powerstate) 'PosSharp.Abstractions.IUposMediator.UpdatePowerState(PosSharp.Abstractions.PowerState)')
 
 <a name='PosSharp.Core.UposMediator.UpdateState(PosSharp.Abstractions.ControlState)'></a>
 
-## UposMediator.UpdateState\(ControlState\) Method
+## UposMediator.UpdateState(ControlState) Method
 
 Updates the current state of the device.
 
@@ -393,4 +393,5 @@ public virtual void UpdateState(PosSharp.Abstractions.ControlState state);
 
 The new state.
 
-Implements [UpdateState\(ControlState\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatestate#possharp-abstractions-iuposmediator-updatestate(possharp-abstractions-controlstate) 'PosSharp.Abstractions.IUposMediator.UpdateState\(PosSharp.Abstractions.ControlState\)')
+Implements [UpdateState(ControlState)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposmediator.updatestate#possharp-abstractions-iuposmediator-updatestate(possharp-abstractions-controlstate) 'PosSharp.Abstractions.IUposMediator.UpdateState(PosSharp.Abstractions.ControlState)')
+

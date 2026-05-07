@@ -12,3 +12,4 @@
 | [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException') | Exception thrown when a UPOS device is in an invalid state for the requested operation. |
 | [AtomicState<T>](PosSharp.Core.AtomicState_Generic.md 'PosSharp.Core.AtomicState_Generic') | Represents a thread-safe atomic state container. |
 | [MediatorSnapshot](PosSharp.Core.MediatorSnapshot.md 'PosSharp.Core.MediatorSnapshot') | Represents a snapshot of the mediator state. |
+

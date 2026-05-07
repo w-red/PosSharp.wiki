@@ -26,3 +26,4 @@ Performs an external health check.
 `Interactive` 3
 
 Performs an interactive health check.
+

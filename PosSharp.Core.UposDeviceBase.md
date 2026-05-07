@@ -16,7 +16,7 @@ Implements [PosSharp.Abstractions.IUposDevice](https://learn.microsoft.com/en-us
 
 <a name='PosSharp.Core.UposDeviceBase.UposDeviceBase()'></a>
 
-## UposDeviceBase\(\) Constructor
+## UposDeviceBase() Constructor
 
 Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp.Core.UposDeviceBase') class with default mediator and handler.
 
@@ -26,7 +26,7 @@ protected UposDeviceBase();
 
 <a name='PosSharp.Core.UposDeviceBase.UposDeviceBase(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler)'></a>
 
-## UposDeviceBase\(IUposMediator, IUposLifecycleHandler\) Constructor
+## UposDeviceBase(IUposMediator, IUposLifecycleHandler) Constructor
 
 Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp.Core.UposDeviceBase') class with provided mediator and handler.
 
@@ -97,7 +97,7 @@ Implements [CapPowerReporting](https://learn.microsoft.com/en-us/dotnet/api/poss
 
 ## UposDeviceBase.CheckHealthText Property
 
-Gets a text description of the results of the last [PosSharp.Abstractions.IUposDevice.CheckHealthAsync\(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync\(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken\)') call.
+Gets a text description of the results of the last [PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)') call.
 
 ```csharp
 public string CheckHealthText { get; }
@@ -142,7 +142,7 @@ Implements [DataEventEnabled](https://learn.microsoft.com/en-us/dotnet/api/possh
 
 ## UposDeviceBase.DataEventEnabledProperty Property
 
-Gets a value indicating whether data event notification is enabled \(Reactive\).
+Gets a value indicating whether data event notification is enabled (Reactive).
 
 ```csharp
 public R3.ReadOnlyReactiveProperty<bool> DataEventEnabledProperty { get; }
@@ -151,7 +151,7 @@ public R3.ReadOnlyReactiveProperty<bool> DataEventEnabledProperty { get; }
 Implements [DataEventEnabledProperty](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.dataeventenabledproperty 'PosSharp.Abstractions.IUposDevice.DataEventEnabledProperty')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposDeviceBase.DataEvents'></a>
 
@@ -166,7 +166,7 @@ public R3.Observable<PosSharp.Abstractions.UposDataEventArgs> DataEvents { get; 
 Implements [DataEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposeventsink.dataevents 'PosSharp.Abstractions.IUposEventSink.DataEvents'), [DataEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.dataevents 'PosSharp.Abstractions.IUposDevice.DataEvents')
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[PosSharp.Abstractions.UposDataEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposdataeventargs 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[PosSharp.Abstractions.UposDataEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposdataeventargs 'PosSharp.Abstractions.UposDataEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Core.UposDeviceBase.DeviceDescription'></a>
 
@@ -211,7 +211,7 @@ public R3.Observable<PosSharp.Abstractions.UposDirectIoEventArgs> DirectIoEvents
 Implements [DirectIoEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposeventsink.directioevents 'PosSharp.Abstractions.IUposEventSink.DirectIoEvents'), [DirectIoEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.directioevents 'PosSharp.Abstractions.IUposDevice.DirectIoEvents')
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[PosSharp.Abstractions.UposDirectIoEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposdirectioeventargs 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[PosSharp.Abstractions.UposDirectIoEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposdirectioeventargs 'PosSharp.Abstractions.UposDirectIoEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Core.UposDeviceBase.ErrorEvents'></a>
 
@@ -226,7 +226,7 @@ public R3.Observable<PosSharp.Abstractions.UposErrorEventArgs> ErrorEvents { get
 Implements [ErrorEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposeventsink.errorevents 'PosSharp.Abstractions.IUposEventSink.ErrorEvents'), [ErrorEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.errorevents 'PosSharp.Abstractions.IUposDevice.ErrorEvents')
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[PosSharp.Abstractions.UposErrorEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerroreventargs 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[PosSharp.Abstractions.UposErrorEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerroreventargs 'PosSharp.Abstractions.UposErrorEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Core.UposDeviceBase.IsBusy'></a>
 
@@ -241,13 +241,13 @@ public R3.ReadOnlyReactiveProperty<bool> IsBusy { get; }
 Implements [IsBusy](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.isbusy 'PosSharp.Abstractions.IUposDevice.IsBusy')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposDeviceBase.IsBusyValue'></a>
 
 ## UposDeviceBase.IsBusyValue Property
 
-Gets a value indicating whether the device is currently processing an operation \(Synchronous\).
+Gets a value indicating whether the device is currently processing an operation (Synchronous).
 
 ```csharp
 public bool IsBusyValue { get; }
@@ -342,7 +342,7 @@ public R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.UposErrorCode> LastErro
 Implements [LastError](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.lasterror 'PosSharp.Abstractions.IUposDevice.LastError')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PosSharp.Abstractions.UposErrorCode](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerrorcode 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PosSharp.Abstractions.UposErrorCode](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposerrorcode 'PosSharp.Abstractions.UposErrorCode')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposDeviceBase.Lifecycle'></a>
 
@@ -383,7 +383,7 @@ public R3.Observable<PosSharp.Abstractions.UposOutputCompleteEventArgs> OutputCo
 Implements [OutputCompleteEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposeventsink.outputcompleteevents 'PosSharp.Abstractions.IUposEventSink.OutputCompleteEvents'), [OutputCompleteEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.outputcompleteevents 'PosSharp.Abstractions.IUposDevice.OutputCompleteEvents')
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[PosSharp.Abstractions.UposOutputCompleteEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposoutputcompleteeventargs 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[PosSharp.Abstractions.UposOutputCompleteEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposoutputcompleteeventargs 'PosSharp.Abstractions.UposOutputCompleteEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 
 <a name='PosSharp.Core.UposDeviceBase.PowerNotify'></a>
 
@@ -473,7 +473,7 @@ public R3.ReadOnlyReactiveProperty<PosSharp.Abstractions.ControlState> State { g
 Implements [State](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.state 'PosSharp.Abstractions.IUposDevice.State')
 
 #### Property Value
-[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty\`1')
+[R3.ReadOnlyReactiveProperty&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')[PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.readonlyreactiveproperty-1 'R3.ReadOnlyReactiveProperty`1')
 
 <a name='PosSharp.Core.UposDeviceBase.StatusUpdateEvents'></a>
 
@@ -488,12 +488,12 @@ public R3.Observable<PosSharp.Abstractions.UposStatusUpdateEventArgs> StatusUpda
 Implements [StatusUpdateEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposeventsink.statusupdateevents 'PosSharp.Abstractions.IUposEventSink.StatusUpdateEvents'), [StatusUpdateEvents](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.statusupdateevents 'PosSharp.Abstractions.IUposDevice.StatusUpdateEvents')
 
 #### Property Value
-[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')[PosSharp.Abstractions.UposStatusUpdateEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposstatusupdateeventargs 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable\`1')
+[R3.Observable&lt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')[PosSharp.Abstractions.UposStatusUpdateEventArgs](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.uposstatusupdateeventargs 'PosSharp.Abstractions.UposStatusUpdateEventArgs')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/r3.observable-1 'R3.Observable`1')
 ### Methods
 
 <a name='PosSharp.Core.UposDeviceBase.AddDisposable(System.IDisposable)'></a>
 
-## UposDeviceBase.AddDisposable\(IDisposable\) Method
+## UposDeviceBase.AddDisposable(IDisposable) Method
 
 Adds a disposable to the extension disposable bag.
 
@@ -510,7 +510,7 @@ The disposable to add.
 
 <a name='PosSharp.Core.UposDeviceBase.AddDisposables(System.IDisposable[])'></a>
 
-## UposDeviceBase.AddDisposables\(IDisposable\[\]\) Method
+## UposDeviceBase.AddDisposables(IDisposable[]) Method
 
 Adds multiple disposables to the extension disposable bag.
 
@@ -521,13 +521,13 @@ protected void AddDisposables(params System.IDisposable[] disposables);
 
 <a name='PosSharp.Core.UposDeviceBase.AddDisposables(System.IDisposable[]).disposables'></a>
 
-`disposables` [System.IDisposable](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable 'System.IDisposable')[\[\]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
+`disposables` [System.IDisposable](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable 'System.IDisposable')[[]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
 
 The disposables to add.
 
 <a name='PosSharp.Core.UposDeviceBase.BeginOperation()'></a>
 
-## UposDeviceBase.BeginOperation\(\) Method
+## UposDeviceBase.BeginOperation() Method
 
 Begins a device operation, setting the [IsBusy](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.IsBusy 'PosSharp.Core.UposDeviceBase.IsBusy') property to true.
 Returns a disposable that automatically resets the busy state when disposed.
@@ -547,7 +547,7 @@ The device is not enabled or already busy.
 
 <a name='PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.CheckHealthAsync\(HealthCheckLevel, CancellationToken\) Method
+## UposDeviceBase.CheckHealthAsync(HealthCheckLevel, CancellationToken) Method
 
 Tests the health of the device.
 
@@ -568,7 +568,7 @@ The level of health check to perform.
 
 A token to cancel the operation.
 
-Implements [CheckHealthAsync\(HealthCheckLevel, CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync\(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken\)')
+Implements [CheckHealthAsync(HealthCheckLevel, CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -576,7 +576,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.ClaimAsync(int,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.ClaimAsync\(int, CancellationToken\) Method
+## UposDeviceBase.ClaimAsync(int, CancellationToken) Method
 
 Claims exclusive access to the device.
 
@@ -597,7 +597,7 @@ Timeout in milliseconds.
 
 A token to cancel the operation.
 
-Implements [ClaimAsync\(int, CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.claimasync#possharp-abstractions-iuposdevice-claimasync(system-int32-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClaimAsync\(System.Int32,System.Threading.CancellationToken\)')
+Implements [ClaimAsync(int, CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.claimasync#possharp-abstractions-iuposdevice-claimasync(system-int32-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClaimAsync(System.Int32,System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -605,7 +605,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.ClearInputAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.ClearInputAsync\(CancellationToken\) Method
+## UposDeviceBase.ClearInputAsync(CancellationToken) Method
 
 Clears all pending input data.
 
@@ -620,7 +620,7 @@ public System.Threading.Tasks.Task ClearInputAsync(System.Threading.Cancellation
 
 A token to cancel the operation.
 
-Implements [ClearInputAsync\(CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.clearinputasync#possharp-abstractions-iuposdevice-clearinputasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClearInputAsync\(System.Threading.CancellationToken\)')
+Implements [ClearInputAsync(CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.clearinputasync#possharp-abstractions-iuposdevice-clearinputasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClearInputAsync(System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -628,7 +628,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.ClearOutputAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.ClearOutputAsync\(CancellationToken\) Method
+## UposDeviceBase.ClearOutputAsync(CancellationToken) Method
 
 Clears all pending buffered output data.
 
@@ -643,7 +643,7 @@ public System.Threading.Tasks.Task ClearOutputAsync(System.Threading.Cancellatio
 
 A token to cancel the operation.
 
-Implements [ClearOutputAsync\(CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.clearoutputasync#possharp-abstractions-iuposdevice-clearoutputasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClearOutputAsync\(System.Threading.CancellationToken\)')
+Implements [ClearOutputAsync(CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.clearoutputasync#possharp-abstractions-iuposdevice-clearoutputasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ClearOutputAsync(System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -651,7 +651,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.CloseAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.CloseAsync\(CancellationToken\) Method
+## UposDeviceBase.CloseAsync(CancellationToken) Method
 
 Closes communication with the device.
 
@@ -666,7 +666,7 @@ public System.Threading.Tasks.Task CloseAsync(System.Threading.CancellationToken
 
 A token to cancel the operation.
 
-Implements [CloseAsync\(CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.closeasync#possharp-abstractions-iuposdevice-closeasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CloseAsync\(System.Threading.CancellationToken\)')
+Implements [CloseAsync(CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.closeasync#possharp-abstractions-iuposdevice-closeasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.CloseAsync(System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -674,7 +674,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.DirectIOAsync(int,int,object,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.DirectIOAsync\(int, int, object, CancellationToken\) Method
+## UposDeviceBase.DirectIOAsync(int, int, object, CancellationToken) Method
 
 Sends a direct command to the device.
 
@@ -707,7 +707,7 @@ Input/output object.
 
 A token to cancel the operation.
 
-Implements [DirectIOAsync\(int, int, object, CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.directioasync#possharp-abstractions-iuposdevice-directioasync(system-int32-system-int32-system-object-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.DirectIOAsync\(System.Int32,System.Int32,System.Object,System.Threading.CancellationToken\)')
+Implements [DirectIOAsync(int, int, object, CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.directioasync#possharp-abstractions-iuposdevice-directioasync(system-int32-system-int32-system-object-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.DirectIOAsync(System.Int32,System.Int32,System.Object,System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -715,7 +715,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.Dispose()'></a>
 
-## UposDeviceBase.Dispose\(\) Method
+## UposDeviceBase.Dispose() Method
 
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
 
@@ -723,11 +723,11 @@ Performs application-defined tasks associated with freeing, releasing, or resett
 public void Dispose();
 ```
 
-Implements [Dispose\(\)](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable.dispose 'System.IDisposable.Dispose')
+Implements [Dispose()](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable.dispose 'System.IDisposable.Dispose')
 
 <a name='PosSharp.Core.UposDeviceBase.Dispose(bool)'></a>
 
-## UposDeviceBase.Dispose\(bool\) Method
+## UposDeviceBase.Dispose(bool) Method
 
 Releases unmanaged and - optionally - managed resources.
 
@@ -744,7 +744,7 @@ protected virtual void Dispose(bool disposing);
 
 <a name='PosSharp.Core.UposDeviceBase.FlushDataEvents()'></a>
 
-## UposDeviceBase.FlushDataEvents\(\) Method
+## UposDeviceBase.FlushDataEvents() Method
 
 Flushes buffered data events to subscribers.
 
@@ -754,7 +754,7 @@ protected void FlushDataEvents();
 
 <a name='PosSharp.Core.UposDeviceBase.InitializeCapabilities(System.Collections.Generic.IDictionary_string,object_)'></a>
 
-## UposDeviceBase.InitializeCapabilities\(IDictionary\<string,object\>\) Method
+## UposDeviceBase.InitializeCapabilities(IDictionary<string,object>) Method
 
 Initializes the device capabilities with a frozen collection.
 
@@ -765,15 +765,15 @@ protected void InitializeCapabilities(System.Collections.Generic.IDictionary<str
 
 <a name='PosSharp.Core.UposDeviceBase.InitializeCapabilities(System.Collections.Generic.IDictionary_string,object_).caps'></a>
 
-`caps` [System.Collections.Generic.IDictionary&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[,](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')[System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary\`2')
+`caps` [System.Collections.Generic.IDictionary&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[,](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')[System.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2 'System.Collections.Generic.IDictionary`2')
 
 The capabilities to freeze.
 
 <a name='PosSharp.Core.UposDeviceBase.OnCheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnCheckHealthAsync\(HealthCheckLevel, CancellationToken\) Method
+## UposDeviceBase.OnCheckHealthAsync(HealthCheckLevel, CancellationToken) Method
 
-Called by [CheckHealthAsync\(HealthCheckLevel, CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.CheckHealthAsync\(PosSharp.Abstractions.HealthCheckLevel, System.Threading.CancellationToken\)') to perform health check logic.
+Called by [CheckHealthAsync(HealthCheckLevel, CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel, System.Threading.CancellationToken)') to perform health check logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task<string> OnCheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel level, System.Threading.CancellationToken ct);
@@ -793,14 +793,14 @@ Level of health check.
 Cancellation token.
 
 #### Returns
-[System.Threading.Tasks.Task&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task-1 'System.Threading.Tasks.Task\`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task-1 'System.Threading.Tasks.Task\`1')  
+[System.Threading.Tasks.Task&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task-1 'System.Threading.Tasks.Task`1')[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task-1 'System.Threading.Tasks.Task`1')  
 Checking result text.
 
 <a name='PosSharp.Core.UposDeviceBase.OnClaimAsync(int,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnClaimAsync\(int, CancellationToken\) Method
+## UposDeviceBase.OnClaimAsync(int, CancellationToken) Method
 
-Called by [ClaimAsync\(int, CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClaimAsync(int,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClaimAsync\(int, System.Threading.CancellationToken\)') to perform device-specific claim logic.
+Called by [ClaimAsync(int, CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClaimAsync(int,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClaimAsync(int, System.Threading.CancellationToken)') to perform device-specific claim logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnClaimAsync(int timeout, System.Threading.CancellationToken ct);
@@ -825,9 +825,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnClearInputAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnClearInputAsync\(CancellationToken\) Method
+## UposDeviceBase.OnClearInputAsync(CancellationToken) Method
 
-Called by [ClearInputAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClearInputAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClearInputAsync\(System.Threading.CancellationToken\)') to clear input buffers.
+Called by [ClearInputAsync(CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClearInputAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClearInputAsync(System.Threading.CancellationToken)') to clear input buffers.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnClearInputAsync(System.Threading.CancellationToken ct);
@@ -846,9 +846,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnClearOutputAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnClearOutputAsync\(CancellationToken\) Method
+## UposDeviceBase.OnClearOutputAsync(CancellationToken) Method
 
-Called by [ClearOutputAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClearOutputAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClearOutputAsync\(System.Threading.CancellationToken\)') to clear output buffers.
+Called by [ClearOutputAsync(CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ClearOutputAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ClearOutputAsync(System.Threading.CancellationToken)') to clear output buffers.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnClearOutputAsync(System.Threading.CancellationToken ct);
@@ -867,9 +867,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnCloseAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnCloseAsync\(CancellationToken\) Method
+## UposDeviceBase.OnCloseAsync(CancellationToken) Method
 
-Called by [CloseAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.CloseAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.CloseAsync\(System.Threading.CancellationToken\)') to perform device-specific close logic.
+Called by [CloseAsync(CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.CloseAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.CloseAsync(System.Threading.CancellationToken)') to perform device-specific close logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnCloseAsync(System.Threading.CancellationToken ct);
@@ -888,9 +888,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnDirectIOAsync(int,int,object,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnDirectIOAsync\(int, int, object, CancellationToken\) Method
+## UposDeviceBase.OnDirectIOAsync(int, int, object, CancellationToken) Method
 
-Called by [DirectIOAsync\(int, int, object, CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.DirectIOAsync(int,int,object,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.DirectIOAsync\(int, int, object, System.Threading.CancellationToken\)') to perform device-specific command logic.
+Called by [DirectIOAsync(int, int, object, CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.DirectIOAsync(int,int,object,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.DirectIOAsync(int, int, object, System.Threading.CancellationToken)') to perform device-specific command logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnDirectIOAsync(int command, int data, object obj, System.Threading.CancellationToken ct);
@@ -927,9 +927,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnDisableAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnDisableAsync\(CancellationToken\) Method
+## UposDeviceBase.OnDisableAsync(CancellationToken) Method
 
-Called by [SetEnabledAsync\(bool, CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.SetEnabledAsync\(bool, System.Threading.CancellationToken\)') when disabling the device.
+Called by [SetEnabledAsync(bool, CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool, System.Threading.CancellationToken)') when disabling the device.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnDisableAsync(System.Threading.CancellationToken ct);
@@ -948,9 +948,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnEnableAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnEnableAsync\(CancellationToken\) Method
+## UposDeviceBase.OnEnableAsync(CancellationToken) Method
 
-Called by [SetEnabledAsync\(bool, CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.SetEnabledAsync\(bool, System.Threading.CancellationToken\)') when enabling the device.
+Called by [SetEnabledAsync(bool, CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool,System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool, System.Threading.CancellationToken)') when enabling the device.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnEnableAsync(System.Threading.CancellationToken ct);
@@ -969,9 +969,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnOpenAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnOpenAsync\(CancellationToken\) Method
+## UposDeviceBase.OnOpenAsync(CancellationToken) Method
 
-Called by [OpenAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.OpenAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.OpenAsync\(System.Threading.CancellationToken\)') to perform device-specific open logic.
+Called by [OpenAsync(CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.OpenAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.OpenAsync(System.Threading.CancellationToken)') to perform device-specific open logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnOpenAsync(System.Threading.CancellationToken ct);
@@ -990,9 +990,9 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OnReleaseAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OnReleaseAsync\(CancellationToken\) Method
+## UposDeviceBase.OnReleaseAsync(CancellationToken) Method
 
-Called by [ReleaseAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ReleaseAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ReleaseAsync\(System.Threading.CancellationToken\)') to perform device-specific release logic.
+Called by [ReleaseAsync(CancellationToken)](PosSharp.Core.UposDeviceBase.md#PosSharp.Core.UposDeviceBase.ReleaseAsync(System.Threading.CancellationToken) 'PosSharp.Core.UposDeviceBase.ReleaseAsync(System.Threading.CancellationToken)') to perform device-specific release logic.
 
 ```csharp
 protected abstract System.Threading.Tasks.Task OnReleaseAsync(System.Threading.CancellationToken ct);
@@ -1011,7 +1011,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.OpenAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.OpenAsync\(CancellationToken\) Method
+## UposDeviceBase.OpenAsync(CancellationToken) Method
 
 Attempts to open the device for communication.
 
@@ -1026,7 +1026,7 @@ public System.Threading.Tasks.Task OpenAsync(System.Threading.CancellationToken 
 
 A token to cancel the operation.
 
-Implements [OpenAsync\(CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.openasync#possharp-abstractions-iuposdevice-openasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.OpenAsync\(System.Threading.CancellationToken\)')
+Implements [OpenAsync(CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.openasync#possharp-abstractions-iuposdevice-openasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.OpenAsync(System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -1034,7 +1034,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.PublishDataEvent(PosSharp.Abstractions.UposDataEventArgs)'></a>
 
-## UposDeviceBase.PublishDataEvent\(UposDataEventArgs\) Method
+## UposDeviceBase.PublishDataEvent(UposDataEventArgs) Method
 
 Publishes a DataEvent to subscribers or buffers it if notification is disabled.
 
@@ -1051,7 +1051,7 @@ The event arguments.
 
 <a name='PosSharp.Core.UposDeviceBase.PublishDirectIoEvent(PosSharp.Abstractions.UposDirectIoEventArgs)'></a>
 
-## UposDeviceBase.PublishDirectIoEvent\(UposDirectIoEventArgs\) Method
+## UposDeviceBase.PublishDirectIoEvent(UposDirectIoEventArgs) Method
 
 Publishes a DirectIOEvent to subscribers.
 
@@ -1068,7 +1068,7 @@ The event arguments.
 
 <a name='PosSharp.Core.UposDeviceBase.PublishErrorEvent(PosSharp.Abstractions.UposErrorEventArgs)'></a>
 
-## UposDeviceBase.PublishErrorEvent\(UposErrorEventArgs\) Method
+## UposDeviceBase.PublishErrorEvent(UposErrorEventArgs) Method
 
 Publishes an ErrorEvent to subscribers.
 
@@ -1085,7 +1085,7 @@ The event arguments.
 
 <a name='PosSharp.Core.UposDeviceBase.PublishOutputCompleteEvent(PosSharp.Abstractions.UposOutputCompleteEventArgs)'></a>
 
-## UposDeviceBase.PublishOutputCompleteEvent\(UposOutputCompleteEventArgs\) Method
+## UposDeviceBase.PublishOutputCompleteEvent(UposOutputCompleteEventArgs) Method
 
 Publishes an OutputCompleteEvent to subscribers.
 
@@ -1102,7 +1102,7 @@ The event arguments.
 
 <a name='PosSharp.Core.UposDeviceBase.PublishStatusUpdateEvent(PosSharp.Abstractions.UposStatusUpdateEventArgs)'></a>
 
-## UposDeviceBase.PublishStatusUpdateEvent\(UposStatusUpdateEventArgs\) Method
+## UposDeviceBase.PublishStatusUpdateEvent(UposStatusUpdateEventArgs) Method
 
 Publishes a StatusUpdateEvent to subscribers.
 
@@ -1119,7 +1119,7 @@ The event arguments.
 
 <a name='PosSharp.Core.UposDeviceBase.ReleaseAsync(System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.ReleaseAsync\(CancellationToken\) Method
+## UposDeviceBase.ReleaseAsync(CancellationToken) Method
 
 Releases exclusive access to the device.
 
@@ -1134,7 +1134,7 @@ public System.Threading.Tasks.Task ReleaseAsync(System.Threading.CancellationTok
 
 A token to cancel the operation.
 
-Implements [ReleaseAsync\(CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.releaseasync#possharp-abstractions-iuposdevice-releaseasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ReleaseAsync\(System.Threading.CancellationToken\)')
+Implements [ReleaseAsync(CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.releaseasync#possharp-abstractions-iuposdevice-releaseasync(system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.ReleaseAsync(System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -1142,7 +1142,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.SetEnabledAsync(bool,System.Threading.CancellationToken)'></a>
 
-## UposDeviceBase.SetEnabledAsync\(bool, CancellationToken\) Method
+## UposDeviceBase.SetEnabledAsync(bool, CancellationToken) Method
 
 Enables or disables the device.
 
@@ -1163,7 +1163,7 @@ public System.Threading.Tasks.Task SetEnabledAsync(bool enabled, System.Threadin
 
 A token to cancel the operation.
 
-Implements [SetEnabledAsync\(bool, CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.setenabledasync#possharp-abstractions-iuposdevice-setenabledasync(system-boolean-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.SetEnabledAsync\(System.Boolean,System.Threading.CancellationToken\)')
+Implements [SetEnabledAsync(bool, CancellationToken)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.setenabledasync#possharp-abstractions-iuposdevice-setenabledasync(system-boolean-system-threading-cancellationtoken) 'PosSharp.Abstractions.IUposDevice.SetEnabledAsync(System.Boolean,System.Threading.CancellationToken)')
 
 #### Returns
 [System.Threading.Tasks.Task](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task 'System.Threading.Tasks.Task')  
@@ -1171,7 +1171,7 @@ A task representing the asynchronous operation.
 
 <a name='PosSharp.Core.UposDeviceBase.ThrowIfDisposed()'></a>
 
-## UposDeviceBase.ThrowIfDisposed\(\) Method
+## UposDeviceBase.ThrowIfDisposed() Method
 
 Throws an [System.ObjectDisposedException](https://learn.microsoft.com/en-us/dotnet/api/system.objectdisposedexception 'System.ObjectDisposedException') if the device is disposed.
 
@@ -1181,7 +1181,7 @@ protected void ThrowIfDisposed();
 
 <a name='PosSharp.Core.UposDeviceBase.TryBeginFlushing()'></a>
 
-## UposDeviceBase.TryBeginFlushing\(\) Method
+## UposDeviceBase.TryBeginFlushing() Method
 
 Tries to acquire the flushing lock atomically.
 
@@ -1195,7 +1195,7 @@ True if the lock was acquired; otherwise, false.
 
 <a name='PosSharp.Core.UposDeviceBase.UpdatePowerState(PosSharp.Abstractions.PowerState)'></a>
 
-## UposDeviceBase.UpdatePowerState\(PowerState\) Method
+## UposDeviceBase.UpdatePowerState(PowerState) Method
 
 Updates the current power state and fires an event if notification is enabled.
 
@@ -1212,7 +1212,7 @@ The new power state.
 
 <a name='PosSharp.Core.UposDeviceBase.VerifyState(PosSharp.Abstractions.ControlState[])'></a>
 
-## UposDeviceBase.VerifyState\(ControlState\[\]\) Method
+## UposDeviceBase.VerifyState(ControlState[]) Method
 
 Verifies that the device is in one of the allowed states.
 
@@ -1223,7 +1223,7 @@ protected void VerifyState(params PosSharp.Abstractions.ControlState[] allowedSt
 
 <a name='PosSharp.Core.UposDeviceBase.VerifyState(PosSharp.Abstractions.ControlState[]).allowedStates'></a>
 
-`allowedStates` [PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[\[\]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
+`allowedStates` [PosSharp.Abstractions.ControlState](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.controlstate 'PosSharp.Abstractions.ControlState')[[]](https://learn.microsoft.com/en-us/dotnet/api/system.array 'System.Array')
 
 The allowed states.
 
@@ -1231,3 +1231,4 @@ The allowed states.
 
 [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp.Core.UposStateException')  
 Thrown when verification fails.
+
