@@ -1,9 +1,8 @@
-#### [PosSharp\.Abstractions](PosSharp.Abstractions.md 'PosSharp\.Abstractions')
-### [PosSharp\.Abstractions](PosSharp.Abstractions.md 'PosSharp\.Abstractions')
+#### [PosSharp.Abstractions](PosSharp.Abstractions.md 'PosSharp.Abstractions')
 
 ## PowerState Enum
 
-Specifies the current power state of the device\.
+Specifies the current power state of the device.
 
 ```csharp
 public enum PowerState
@@ -14,28 +13,28 @@ public enum PowerState
 
 `Unknown` 0
 
-The power state is unknown or not supported\.
+The power state is unknown or not supported.
 
 <a name='PosSharp.Abstractions.PowerState.Online'></a>
 
 `Online` 2001
 
-The device is powered on\.
+The device is powered on.
 
 <a name='PosSharp.Abstractions.PowerState.Off'></a>
 
 `Off` 2002
 
-The device is powered off\.
+The device is powered off.
 
 <a name='PosSharp.Abstractions.PowerState.Offline'></a>
 
 `Offline` 2003
 
-The device is powered on but offline\.
+The device is powered on but offline.
 
 <a name='PosSharp.Abstractions.PowerState.OffOffline'></a>
 
 `OffOffline` 2004
 
-The device is powered off and offline\.
+The device is powered off and offline.
