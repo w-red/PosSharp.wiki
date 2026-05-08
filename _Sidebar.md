@@ -4,7 +4,9 @@
 
 # [[Home]]
 
-## **[[PosSharp.Abstractions]]**
+<details>
+<summary><b>[[PosSharp.Abstractions]]</b></summary>
+
 - **Interfaces**
   - [[IUposDevice|PosSharp.Abstractions.IUposDevice]]
   - [[IUposMediator|PosSharp.Abstractions.IUposMediator]]
@@ -27,7 +29,11 @@
   - [[UposErrorCode|PosSharp.Abstractions.UposErrorCode]]
   - [[HealthCheckLevel|PosSharp.Abstractions.HealthCheckLevel]]
 
-## **[[PosSharp.Core]]**
+</details>
+
+<details>
+<summary><b>[[PosSharp.Core]]</b></summary>
+
 - **Lifecycle Management**
   - [[UposLifecycleManager|PosSharp.Core.Lifecycle.UposLifecycleManager]]
   - [[StandardLifecycleHandler|PosSharp.Core.Lifecycle.StandardLifecycleHandler]]
@@ -41,3 +47,4 @@
 - **Exceptions**
   - [[UposStateException|PosSharp.Core.UposStateException]]
 
+</details>
