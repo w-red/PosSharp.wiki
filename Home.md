@@ -6,6 +6,19 @@
 
 Welcome to the PosSharp API documentation. This reference is automatically generated from the source code.
 
+## 🚀 Quick Navigation
+
+### [UPOS Compliance Matrix](compliance.md)
+Detailed breakdown of supported UPOS common properties, methods, and events.
+
+### 🔄 Migration & Mapping Tables
+Guides for developers moving from other POS standards:
+- **[POS for .NET (Microsoft)](pos_for_dotnet.md)**: Class and concept mapping.
+- **[OPOS (ActiveX/OCX)](opos.md)**: Transition guide for legacy controls.
+- **[JavaPOS (JPOS)](jpos.md)**: Mapping between JavaPOS and PosSharp.
+
+---
+
 ## Assemblies
 
 - **[[PosSharp.Abstractions]]**: Fundamental interfaces, enums, and reactive types for UPOS devices.
