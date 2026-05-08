@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/mainlogo.png" width="120">
+  <a href="Home"><img src="images/mainlogo.png" width="120"></a>
 </p>
 
 # [[Home]]
