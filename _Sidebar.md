@@ -6,7 +6,7 @@
 
 ## **[[PosSharp.Abstractions]]**
 <details>
-<summary><i>API Reference List</i></summary>
+<summary><i>Expand / Collapse</i></summary>
 
 - **Interfaces**
   - [[IUposDevice|PosSharp.Abstractions.IUposDevice]]
