@@ -9,8 +9,8 @@
 
 | Overloads | |
 | :--- | :--- |
-| [UposDeviceBase\(\)](PosSharp.Core.UposDeviceBase.#ctor#PosSharp.Core.UposDeviceBase.UposDeviceBase() 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with default mediator and handler\. |
-| [UposDeviceBase\(IUposMediator, IUposLifecycleHandler\)](PosSharp.Core.UposDeviceBase.#ctor#PosSharp.Core.UposDeviceBase.UposDeviceBase(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler) 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(PosSharp\.Abstractions\.IUposMediator, PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with provided mediator and handler\. |
+| [UposDeviceBase\(\)](PosSharp.Core.UposDeviceBase.#ctor.md#PosSharp.Core.UposDeviceBase.UposDeviceBase() 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with default mediator and handler\. |
+| [UposDeviceBase\(IUposMediator, IUposLifecycleHandler\)](PosSharp.Core.UposDeviceBase.#ctor.md#PosSharp.Core.UposDeviceBase.UposDeviceBase(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler) 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(PosSharp\.Abstractions\.IUposMediator, PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with provided mediator and handler\. |
 
 <a name='ctor.md#PosSharp.Core.UposDeviceBase.UposDeviceBase()'></a>
 
