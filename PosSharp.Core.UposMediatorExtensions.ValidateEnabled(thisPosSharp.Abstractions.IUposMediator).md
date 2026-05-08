@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposMediatorExtensions](PosSharp.Core.UposMediatorExtensions 'PosSharp\.Core\.UposMediatorExtensions')
 
 ## UposMediatorExtensions\.ValidateEnabled\(this IUposMediator\) Method

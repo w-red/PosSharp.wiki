@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Abstractions](index 'index')
+#### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions')
 ### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions')
 
 ## HealthCheckLevel Enum

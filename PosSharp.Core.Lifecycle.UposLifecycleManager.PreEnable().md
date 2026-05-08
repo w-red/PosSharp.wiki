@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
 
 ## UposLifecycleManager\.PreEnable\(\) Method

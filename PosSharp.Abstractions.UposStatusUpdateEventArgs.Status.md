@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Abstractions](index 'index')
+#### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions')
 ### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions').[UposStatusUpdateEventArgs](PosSharp.Abstractions.UposStatusUpdateEventArgs 'PosSharp\.Abstractions\.UposStatusUpdateEventArgs')
 
 ## UposStatusUpdateEventArgs\.Status Property

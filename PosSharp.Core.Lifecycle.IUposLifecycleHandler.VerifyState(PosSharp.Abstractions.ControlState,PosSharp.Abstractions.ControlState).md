@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler 'PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler')
 
 ## IUposLifecycleHandler\.VerifyState\(ControlState, ControlState\) Method

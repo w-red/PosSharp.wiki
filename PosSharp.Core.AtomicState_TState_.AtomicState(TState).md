@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>')
 
 ## AtomicState\(TState\) Constructor

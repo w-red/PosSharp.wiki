@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposMediator](PosSharp.Core.UposMediator 'PosSharp\.Core\.UposMediator')
 
 ## UposMediator\.SetBusy\(bool\) Method

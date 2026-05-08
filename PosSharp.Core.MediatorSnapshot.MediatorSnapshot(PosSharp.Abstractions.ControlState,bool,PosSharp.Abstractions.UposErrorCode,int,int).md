@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[MediatorSnapshot](PosSharp.Core.MediatorSnapshot 'PosSharp\.Core\.MediatorSnapshot')
 
 ## MediatorSnapshot\(ControlState, bool, UposErrorCode, int, int\) Constructor

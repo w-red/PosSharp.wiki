@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Core](index 'index')
+#### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 ### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')
 
 ## UposStateException\.ErrorCode Property

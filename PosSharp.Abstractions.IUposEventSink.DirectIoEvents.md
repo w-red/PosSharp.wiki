@@ -2,7 +2,7 @@
 
 ---
 
-#### [PosSharp\.Abstractions](index 'index')
+#### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions')
 ### [PosSharp\.Abstractions](PosSharp.Abstractions 'PosSharp\.Abstractions').[IUposEventSink](PosSharp.Abstractions.IUposEventSink 'PosSharp\.Abstractions\.IUposEventSink')
 
 ## IUposEventSink\.DirectIoEvents Property
