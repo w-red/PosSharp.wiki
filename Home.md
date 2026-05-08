@@ -16,15 +16,13 @@ Welcome to the PosSharp API documentation. This reference is automatically gener
 - **[[IUposDevice|PosSharp.Abstractions.IUposDevice]]**: The primary interface for all UPOS devices.
 - **[[IUposMediator|PosSharp.Abstractions.IUposMediator]]**: The mediator interface for state synchronization and command routing.
 
-## 📚 Main Project Manuals (Non-Generated)
+## 📖 Main Project Documentation (GitHub Repository)
 
-### [UPOS Compliance Matrix](compliance)
-Detailed breakdown of supported UPOS common properties, methods, and events.
+For detailed guides, design principles, and compliance information, please refer to the main repository's documentation:
 
-### 🔄 Migration & Mapping Tables
-Guides for developers moving from other POS standards:
-- **[POS for .NET (Microsoft)](pos_for_dotnet)**: Class and concept mapping.
-- **[OPOS (ActiveX/OCX)](opos)**: Transition guide for legacy controls.
-- **[JavaPOS (JPOS)](jpos)**: Mapping between JavaPOS and PosSharp.
+- **[UPOS Compliance Matrix](https://github.com/w-red/PosSharp/blob/main/docs/compliance.md)**
+- **[POS for .NET Compatibility Guide](https://github.com/w-red/PosSharp/blob/main/docs/pos_for_dotnet.md)**
+- **[OPOS Mapping Table](https://github.com/w-red/PosSharp/blob/main/docs/opos.md)**
+- **[JavaPOS (JPOS) Mapping](https://github.com/w-red/PosSharp/blob/main/docs/jpos.md)**
 
 ---
