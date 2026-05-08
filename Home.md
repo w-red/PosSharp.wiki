@@ -26,6 +26,10 @@ graph TD
 
     %% Dependency relationship
     Core -.->|Depends on| Abstractions
+
+    %% Usage Patterns
+    App([Your Application]) -.->|Uses| Abstractions
+    Dev([Your Device]) -.->|Implements| Core
 ```
 
 ## 🧱 Assemblies
