@@ -34,7 +34,7 @@
 
 ## **[[PosSharp.Core]]**
 <details>
-<summary><i>API Reference List</i></summary>
+<summary><i>Expand / Collapse</i></summary>
 
 - **Lifecycle Management**
   - [[UposLifecycleManager|PosSharp.Core.Lifecycle.UposLifecycleManager]]
