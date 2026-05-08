@@ -4,8 +4,9 @@
 
 # [[Home]]
 
+## **[[PosSharp.Abstractions]]**
 <details>
-<summary><b>[[PosSharp.Abstractions]]</b></summary>
+<summary><i>API Reference List</i></summary>
 
 - **Interfaces**
   - [[IUposDevice|PosSharp.Abstractions.IUposDevice]]
@@ -31,8 +32,9 @@
 
 </details>
 
+## **[[PosSharp.Core]]**
 <details>
-<summary><b>[[PosSharp.Core]]</b></summary>
+<summary><i>API Reference List</i></summary>
 
 - **Lifecycle Management**
   - [[UposLifecycleManager|PosSharp.Core.Lifecycle.UposLifecycleManager]]
