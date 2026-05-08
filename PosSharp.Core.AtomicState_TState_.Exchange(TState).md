@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>')
 
 ## AtomicState\<TState\>\.Exchange\(TState\) Method
 
@@ -16,12 +16,12 @@ public TState Exchange(TState newState);
 
 <a name='PosSharp.Core.AtomicState_TState_.Exchange(TState).newState'></a>
 
-`newState` [TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')
+`newState` [TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')
 
 新しい状態。
 
 #### Returns
-[TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')  
+[TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')  
 置換前の状態。
 
 #### Exceptions

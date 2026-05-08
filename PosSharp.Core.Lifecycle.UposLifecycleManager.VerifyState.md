@@ -2,15 +2,15 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle').[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager.md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
 
 ## UposLifecycleManager\.VerifyState Method
 
 | Overloads | |
 | :--- | :--- |
-| [VerifyState\(ControlState\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState.md#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\)') | Verifies that the device is in the required state\. |
-| [VerifyState\(ControlState\[\]\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState.md#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[]) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\[\]\)') | Verifies that the device is in one of the allowed states\. |
+| [VerifyState\(ControlState\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\)') | Verifies that the device is in the required state\. |
+| [VerifyState\(ControlState\[\]\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[]) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\[\]\)') | Verifies that the device is in one of the allowed states\. |
 
 <a name='PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState)'></a>
 
@@ -48,5 +48,5 @@ The allowed states\.
 
 #### Exceptions
 
-[UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException')  
+[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')  
 Thrown when verification fails\.

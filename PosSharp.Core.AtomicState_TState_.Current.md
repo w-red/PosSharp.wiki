@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>')
 
 ## AtomicState\<TState\>\.Current Property
 
@@ -14,4 +14,4 @@ public TState Current { get; }
 ```
 
 #### Property Value
-[TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')
+[TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')

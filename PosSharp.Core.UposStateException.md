@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 
 ## UposStateException Class
 
@@ -17,11 +17,11 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 | Constructors | |
 | :--- | :--- |
-| [UposStateException\(ControlState, IReadOnlyList&lt;ControlState&gt;, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor.md#PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(PosSharp\.Abstractions\.ControlState, System\.Collections\.Generic\.IReadOnlyList\<PosSharp\.Abstractions\.ControlState\>, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\. |
-| [UposStateException\(string, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor.md#PosSharp.Core.UposStateException.UposStateException(string,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(string, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\. |
+| [UposStateException\(ControlState, IReadOnlyList&lt;ControlState&gt;, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor#PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(PosSharp\.Abstractions\.ControlState, System\.Collections\.Generic\.IReadOnlyList\<PosSharp\.Abstractions\.ControlState\>, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\. |
+| [UposStateException\(string, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor#PosSharp.Core.UposStateException.UposStateException(string,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(string, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\. |
 
 | Properties | |
 | :--- | :--- |
-| [AllowedStates](PosSharp.Core.UposStateException.AllowedStates.md 'PosSharp\.Core\.UposStateException\.AllowedStates') | Gets the list of states that were allowed for the operation\. |
-| [CurrentState](PosSharp.Core.UposStateException.CurrentState.md 'PosSharp\.Core\.UposStateException\.CurrentState') | Gets the state of the device at the time the exception was thrown\. |
-| [ErrorCode](PosSharp.Core.UposStateException.ErrorCode.md 'PosSharp\.Core\.UposStateException\.ErrorCode') | Gets the UPOS error code associated with this exception\. |
+| [AllowedStates](PosSharp.Core.UposStateException.AllowedStates 'PosSharp\.Core\.UposStateException\.AllowedStates') | Gets the list of states that were allowed for the operation\. |
+| [CurrentState](PosSharp.Core.UposStateException.CurrentState 'PosSharp\.Core\.UposStateException\.CurrentState') | Gets the state of the device at the time the exception was thrown\. |
+| [ErrorCode](PosSharp.Core.UposStateException.ErrorCode 'PosSharp\.Core\.UposStateException\.ErrorCode') | Gets the UPOS error code associated with this exception\. |

@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle').[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager.md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
 
 ## UposLifecycleManager\.TransitionTo\(ControlState\) Method
 

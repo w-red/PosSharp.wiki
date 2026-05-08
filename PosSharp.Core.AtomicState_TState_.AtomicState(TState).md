@@ -2,12 +2,12 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>')
 
 ## AtomicState\(TState\) Constructor
 
-[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>') の新しいインスタンスを初期化します。
+[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>') の新しいインスタンスを初期化します。
 
 ```csharp
 public AtomicState(TState initial);
@@ -16,7 +16,7 @@ public AtomicState(TState initial);
 
 <a name='PosSharp.Core.AtomicState_TState_.AtomicState(TState).initial'></a>
 
-`initial` [TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')
+`initial` [TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')
 
 初期状態。
 

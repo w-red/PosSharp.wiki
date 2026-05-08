@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 
 ## UposDeviceBase Class
 
@@ -20,55 +20,55 @@ Implements [PosSharp\.Abstractions\.IUposDevice](https://learn.microsoft.com/en-
 
 | Constructors | |
 | :--- | :--- |
-| [UposDeviceBase\(\)](PosSharp.Core.UposDeviceBase.#ctor.md#PosSharp.Core.UposDeviceBase.UposDeviceBase() 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp\.Core\.UposDeviceBase') class with default mediator and handler\. |
-| [UposDeviceBase\(IUposMediator, IUposLifecycleHandler\)](PosSharp.Core.UposDeviceBase.#ctor.md#PosSharp.Core.UposDeviceBase.UposDeviceBase(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler) 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(PosSharp\.Abstractions\.IUposMediator, PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp\.Core\.UposDeviceBase') class with provided mediator and handler\. |
+| [UposDeviceBase\(\)](PosSharp.Core.UposDeviceBase.#ctor#PosSharp.Core.UposDeviceBase.UposDeviceBase() 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with default mediator and handler\. |
+| [UposDeviceBase\(IUposMediator, IUposLifecycleHandler\)](PosSharp.Core.UposDeviceBase.#ctor#PosSharp.Core.UposDeviceBase.UposDeviceBase(PosSharp.Abstractions.IUposMediator,PosSharp.Core.Lifecycle.IUposLifecycleHandler) 'PosSharp\.Core\.UposDeviceBase\.UposDeviceBase\(PosSharp\.Abstractions\.IUposMediator, PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler\)') | Initializes a new instance of the [UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase') class with provided mediator and handler\. |
 
 | Properties | |
 | :--- | :--- |
-| [AutoDisable](PosSharp.Core.UposDeviceBase.AutoDisable.md 'PosSharp\.Core\.UposDeviceBase\.AutoDisable') | Gets or sets a value indicating whether the device is automatically disabled after a data event is fired\. |
-| [Capabilities](PosSharp.Core.UposDeviceBase.Capabilities.md 'PosSharp\.Core\.UposDeviceBase\.Capabilities') | Gets the frozen capabilities of the device\. |
-| [CapPowerReporting](PosSharp.Core.UposDeviceBase.CapPowerReporting.md 'PosSharp\.Core\.UposDeviceBase\.CapPowerReporting') | Gets the power reporting capabilities of the device\. |
-| [CheckHealthText](PosSharp.Core.UposDeviceBase.CheckHealthText.md 'PosSharp\.Core\.UposDeviceBase\.CheckHealthText') | Gets a text description of the results of the last [PosSharp\.Abstractions\.IUposDevice\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel,System\.Threading\.CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp\.Abstractions\.IUposDevice\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel,System\.Threading\.CancellationToken\)') call\. |
-| [DataCount](PosSharp.Core.UposDeviceBase.DataCount.md 'PosSharp\.Core\.UposDeviceBase\.DataCount') | Gets the number of data events currently queued\. |
-| [DataEventEnabled](PosSharp.Core.UposDeviceBase.DataEventEnabled.md 'PosSharp\.Core\.UposDeviceBase\.DataEventEnabled') | Gets a value indicating whether data event notification is enabled\. |
-| [DataEventEnabledProperty](PosSharp.Core.UposDeviceBase.DataEventEnabledProperty.md 'PosSharp\.Core\.UposDeviceBase\.DataEventEnabledProperty') | Gets a value indicating whether data event notification is enabled \(Reactive\)\. |
-| [DataEvents](PosSharp.Core.UposDeviceBase.DataEvents.md 'PosSharp\.Core\.UposDeviceBase\.DataEvents') | Gets a stream of DataEvents\. |
-| [DeviceDescription](PosSharp.Core.UposDeviceBase.DeviceDescription.md 'PosSharp\.Core\.UposDeviceBase\.DeviceDescription') | Gets a description of the physical device\. |
-| [DeviceName](PosSharp.Core.UposDeviceBase.DeviceName.md 'PosSharp\.Core\.UposDeviceBase\.DeviceName') | Gets the name of the physical device\. |
-| [DirectIoEvents](PosSharp.Core.UposDeviceBase.DirectIoEvents.md 'PosSharp\.Core\.UposDeviceBase\.DirectIoEvents') | Gets a stream of DirectIOEvents\. |
-| [ErrorEvents](PosSharp.Core.UposDeviceBase.ErrorEvents.md 'PosSharp\.Core\.UposDeviceBase\.ErrorEvents') | Gets a stream of ErrorEvents\. |
-| [IsBusy](PosSharp.Core.UposDeviceBase.IsBusy.md 'PosSharp\.Core\.UposDeviceBase\.IsBusy') | Gets a value indicating whether the device is currently processing an operation\. |
-| [IsBusyValue](PosSharp.Core.UposDeviceBase.IsBusyValue.md 'PosSharp\.Core\.UposDeviceBase\.IsBusyValue') | Gets a value indicating whether the device is currently processing an operation \(Synchronous\)\. |
-| [IsClaimed](PosSharp.Core.UposDeviceBase.IsClaimed.md 'PosSharp\.Core\.UposDeviceBase\.IsClaimed') | Gets a value indicating whether the device is claimed\. |
-| [IsEnabled](PosSharp.Core.UposDeviceBase.IsEnabled.md 'PosSharp\.Core\.UposDeviceBase\.IsEnabled') | Gets a value indicating whether the device is enabled\. |
-| [IsFlushing](PosSharp.Core.UposDeviceBase.IsFlushing.md 'PosSharp\.Core\.UposDeviceBase\.IsFlushing') | Gets a value indicating whether buffered data events are currently being flushed\. |
-| [IsOpen](PosSharp.Core.UposDeviceBase.IsOpen.md 'PosSharp\.Core\.UposDeviceBase\.IsOpen') | Gets a value indicating whether the device is open\. |
-| [IsStateVerificationEnabled](PosSharp.Core.UposDeviceBase.IsStateVerificationEnabled.md 'PosSharp\.Core\.UposDeviceBase\.IsStateVerificationEnabled') | Gets or sets a value indicating whether state verification is enabled\. |
-| [LastError](PosSharp.Core.UposDeviceBase.LastError.md 'PosSharp\.Core\.UposDeviceBase\.LastError') | Gets the result code of the last completed operation\. |
-| [Lifecycle](PosSharp.Core.UposDeviceBase.Lifecycle.md 'PosSharp\.Core\.UposDeviceBase\.Lifecycle') | Gets the lifecycle manager that validates state transitions\. |
-| [Mediator](PosSharp.Core.UposDeviceBase.Mediator.md 'PosSharp\.Core\.UposDeviceBase\.Mediator') | Gets the mediator that coordinates state and operations\. |
-| [OutputCompleteEvents](PosSharp.Core.UposDeviceBase.OutputCompleteEvents.md 'PosSharp\.Core\.UposDeviceBase\.OutputCompleteEvents') | Gets a stream of OutputCompleteEvents\. |
-| [PowerNotify](PosSharp.Core.UposDeviceBase.PowerNotify.md 'PosSharp\.Core\.UposDeviceBase\.PowerNotify') | Gets or sets the power notification mode\. |
-| [PowerState](PosSharp.Core.UposDeviceBase.PowerState.md 'PosSharp\.Core\.UposDeviceBase\.PowerState') | Gets the current power state of the device\. |
-| [ResultCodeExtended](PosSharp.Core.UposDeviceBase.ResultCodeExtended.md 'PosSharp\.Core\.UposDeviceBase\.ResultCodeExtended') | Gets the extended result code of the last completed operation\. |
-| [ServiceObjectDescription](PosSharp.Core.UposDeviceBase.ServiceObjectDescription.md 'PosSharp\.Core\.UposDeviceBase\.ServiceObjectDescription') | Gets a description of the Service Object\. |
-| [ServiceObjectVersion](PosSharp.Core.UposDeviceBase.ServiceObjectVersion.md 'PosSharp\.Core\.UposDeviceBase\.ServiceObjectVersion') | Gets the version of the Service Object\. |
-| [State](PosSharp.Core.UposDeviceBase.State.md 'PosSharp\.Core\.UposDeviceBase\.State') | Gets the current logical state of the device\. |
-| [StatusUpdateEvents](PosSharp.Core.UposDeviceBase.StatusUpdateEvents.md 'PosSharp\.Core\.UposDeviceBase\.StatusUpdateEvents') | Gets a stream of StatusUpdateEvents\. |
+| [AutoDisable](PosSharp.Core.UposDeviceBase.AutoDisable 'PosSharp\.Core\.UposDeviceBase\.AutoDisable') | Gets or sets a value indicating whether the device is automatically disabled after a data event is fired\. |
+| [Capabilities](PosSharp.Core.UposDeviceBase.Capabilities 'PosSharp\.Core\.UposDeviceBase\.Capabilities') | Gets the frozen capabilities of the device\. |
+| [CapPowerReporting](PosSharp.Core.UposDeviceBase.CapPowerReporting 'PosSharp\.Core\.UposDeviceBase\.CapPowerReporting') | Gets the power reporting capabilities of the device\. |
+| [CheckHealthText](PosSharp.Core.UposDeviceBase.CheckHealthText 'PosSharp\.Core\.UposDeviceBase\.CheckHealthText') | Gets a text description of the results of the last [PosSharp\.Abstractions\.IUposDevice\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel,System\.Threading\.CancellationToken\)](https://learn.microsoft.com/en-us/dotnet/api/possharp.abstractions.iuposdevice.checkhealthasync#possharp-abstractions-iuposdevice-checkhealthasync(possharp-abstractions-healthchecklevel-system-threading-cancellationtoken) 'PosSharp\.Abstractions\.IUposDevice\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel,System\.Threading\.CancellationToken\)') call\. |
+| [DataCount](PosSharp.Core.UposDeviceBase.DataCount 'PosSharp\.Core\.UposDeviceBase\.DataCount') | Gets the number of data events currently queued\. |
+| [DataEventEnabled](PosSharp.Core.UposDeviceBase.DataEventEnabled 'PosSharp\.Core\.UposDeviceBase\.DataEventEnabled') | Gets a value indicating whether data event notification is enabled\. |
+| [DataEventEnabledProperty](PosSharp.Core.UposDeviceBase.DataEventEnabledProperty 'PosSharp\.Core\.UposDeviceBase\.DataEventEnabledProperty') | Gets a value indicating whether data event notification is enabled \(Reactive\)\. |
+| [DataEvents](PosSharp.Core.UposDeviceBase.DataEvents 'PosSharp\.Core\.UposDeviceBase\.DataEvents') | Gets a stream of DataEvents\. |
+| [DeviceDescription](PosSharp.Core.UposDeviceBase.DeviceDescription 'PosSharp\.Core\.UposDeviceBase\.DeviceDescription') | Gets a description of the physical device\. |
+| [DeviceName](PosSharp.Core.UposDeviceBase.DeviceName 'PosSharp\.Core\.UposDeviceBase\.DeviceName') | Gets the name of the physical device\. |
+| [DirectIoEvents](PosSharp.Core.UposDeviceBase.DirectIoEvents 'PosSharp\.Core\.UposDeviceBase\.DirectIoEvents') | Gets a stream of DirectIOEvents\. |
+| [ErrorEvents](PosSharp.Core.UposDeviceBase.ErrorEvents 'PosSharp\.Core\.UposDeviceBase\.ErrorEvents') | Gets a stream of ErrorEvents\. |
+| [IsBusy](PosSharp.Core.UposDeviceBase.IsBusy 'PosSharp\.Core\.UposDeviceBase\.IsBusy') | Gets a value indicating whether the device is currently processing an operation\. |
+| [IsBusyValue](PosSharp.Core.UposDeviceBase.IsBusyValue 'PosSharp\.Core\.UposDeviceBase\.IsBusyValue') | Gets a value indicating whether the device is currently processing an operation \(Synchronous\)\. |
+| [IsClaimed](PosSharp.Core.UposDeviceBase.IsClaimed 'PosSharp\.Core\.UposDeviceBase\.IsClaimed') | Gets a value indicating whether the device is claimed\. |
+| [IsEnabled](PosSharp.Core.UposDeviceBase.IsEnabled 'PosSharp\.Core\.UposDeviceBase\.IsEnabled') | Gets a value indicating whether the device is enabled\. |
+| [IsFlushing](PosSharp.Core.UposDeviceBase.IsFlushing 'PosSharp\.Core\.UposDeviceBase\.IsFlushing') | Gets a value indicating whether buffered data events are currently being flushed\. |
+| [IsOpen](PosSharp.Core.UposDeviceBase.IsOpen 'PosSharp\.Core\.UposDeviceBase\.IsOpen') | Gets a value indicating whether the device is open\. |
+| [IsStateVerificationEnabled](PosSharp.Core.UposDeviceBase.IsStateVerificationEnabled 'PosSharp\.Core\.UposDeviceBase\.IsStateVerificationEnabled') | Gets or sets a value indicating whether state verification is enabled\. |
+| [LastError](PosSharp.Core.UposDeviceBase.LastError 'PosSharp\.Core\.UposDeviceBase\.LastError') | Gets the result code of the last completed operation\. |
+| [Lifecycle](PosSharp.Core.UposDeviceBase.Lifecycle 'PosSharp\.Core\.UposDeviceBase\.Lifecycle') | Gets the lifecycle manager that validates state transitions\. |
+| [Mediator](PosSharp.Core.UposDeviceBase.Mediator 'PosSharp\.Core\.UposDeviceBase\.Mediator') | Gets the mediator that coordinates state and operations\. |
+| [OutputCompleteEvents](PosSharp.Core.UposDeviceBase.OutputCompleteEvents 'PosSharp\.Core\.UposDeviceBase\.OutputCompleteEvents') | Gets a stream of OutputCompleteEvents\. |
+| [PowerNotify](PosSharp.Core.UposDeviceBase.PowerNotify 'PosSharp\.Core\.UposDeviceBase\.PowerNotify') | Gets or sets the power notification mode\. |
+| [PowerState](PosSharp.Core.UposDeviceBase.PowerState 'PosSharp\.Core\.UposDeviceBase\.PowerState') | Gets the current power state of the device\. |
+| [ResultCodeExtended](PosSharp.Core.UposDeviceBase.ResultCodeExtended 'PosSharp\.Core\.UposDeviceBase\.ResultCodeExtended') | Gets the extended result code of the last completed operation\. |
+| [ServiceObjectDescription](PosSharp.Core.UposDeviceBase.ServiceObjectDescription 'PosSharp\.Core\.UposDeviceBase\.ServiceObjectDescription') | Gets a description of the Service Object\. |
+| [ServiceObjectVersion](PosSharp.Core.UposDeviceBase.ServiceObjectVersion 'PosSharp\.Core\.UposDeviceBase\.ServiceObjectVersion') | Gets the version of the Service Object\. |
+| [State](PosSharp.Core.UposDeviceBase.State 'PosSharp\.Core\.UposDeviceBase\.State') | Gets the current logical state of the device\. |
+| [StatusUpdateEvents](PosSharp.Core.UposDeviceBase.StatusUpdateEvents 'PosSharp\.Core\.UposDeviceBase\.StatusUpdateEvents') | Gets a stream of StatusUpdateEvents\. |
 
 | Methods | |
 | :--- | :--- |
 | [AddDisposable\(IDisposable\)](PosSharp.Core.UposDeviceBase.AddDisposable(System.IDisposable).md 'PosSharp\.Core\.UposDeviceBase\.AddDisposable\(System\.IDisposable\)') | Adds a disposable to the extension disposable bag\. |
 | [AddDisposables\(IDisposable\[\]\)](PosSharp.Core.UposDeviceBase.AddDisposables(System.IDisposable[]).md 'PosSharp\.Core\.UposDeviceBase\.AddDisposables\(System\.IDisposable\[\]\)') | Adds multiple disposables to the extension disposable bag\. |
-| [BeginOperation\(\)](PosSharp.Core.UposDeviceBase.BeginOperation().md 'PosSharp\.Core\.UposDeviceBase\.BeginOperation\(\)') | Begins a device operation, setting the [IsBusy](PosSharp.Core.UposDeviceBase.IsBusy.md 'PosSharp\.Core\.UposDeviceBase\.IsBusy') property to true\. Returns a disposable that automatically resets the busy state when disposed\. |
+| [BeginOperation\(\)](PosSharp.Core.UposDeviceBase.BeginOperation().md 'PosSharp\.Core\.UposDeviceBase\.BeginOperation\(\)') | Begins a device operation, setting the [IsBusy](PosSharp.Core.UposDeviceBase.IsBusy 'PosSharp\.Core\.UposDeviceBase\.IsBusy') property to true\. Returns a disposable that automatically resets the busy state when disposed\. |
 | [CheckHealthAsync\(HealthCheckLevel, CancellationToken\)](PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel, System\.Threading\.CancellationToken\)') | Tests the health of the device\. |
 | [ClaimAsync\(int, CancellationToken\)](PosSharp.Core.UposDeviceBase.ClaimAsync(int,System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.ClaimAsync\(int, System\.Threading\.CancellationToken\)') | Claims exclusive access to the device\. |
 | [ClearInputAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.ClearInputAsync(System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.ClearInputAsync\(System\.Threading\.CancellationToken\)') | Clears all pending input data\. |
 | [ClearOutputAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.ClearOutputAsync(System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.ClearOutputAsync\(System\.Threading\.CancellationToken\)') | Clears all pending buffered output data\. |
 | [CloseAsync\(CancellationToken\)](PosSharp.Core.UposDeviceBase.CloseAsync(System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.CloseAsync\(System\.Threading\.CancellationToken\)') | Closes communication with the device\. |
 | [DirectIOAsync\(int, int, object, CancellationToken\)](PosSharp.Core.UposDeviceBase.DirectIOAsync(int,int,object,System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.DirectIOAsync\(int, int, object, System\.Threading\.CancellationToken\)') | Sends a direct command to the device\. |
-| [Dispose\(\)](PosSharp.Core.UposDeviceBase.Dispose.md#PosSharp.Core.UposDeviceBase.Dispose() 'PosSharp\.Core\.UposDeviceBase\.Dispose\(\)') | Performs application\-defined tasks associated with freeing, releasing, or resetting unmanaged resources\. |
-| [Dispose\(bool\)](PosSharp.Core.UposDeviceBase.Dispose.md#PosSharp.Core.UposDeviceBase.Dispose(bool) 'PosSharp\.Core\.UposDeviceBase\.Dispose\(bool\)') | Releases unmanaged and \- optionally \- managed resources\. |
+| [Dispose\(\)](PosSharp.Core.UposDeviceBase.Dispose#PosSharp.Core.UposDeviceBase.Dispose() 'PosSharp\.Core\.UposDeviceBase\.Dispose\(\)') | Performs application\-defined tasks associated with freeing, releasing, or resetting unmanaged resources\. |
+| [Dispose\(bool\)](PosSharp.Core.UposDeviceBase.Dispose#PosSharp.Core.UposDeviceBase.Dispose(bool) 'PosSharp\.Core\.UposDeviceBase\.Dispose\(bool\)') | Releases unmanaged and \- optionally \- managed resources\. |
 | [FlushDataEvents\(\)](PosSharp.Core.UposDeviceBase.FlushDataEvents().md 'PosSharp\.Core\.UposDeviceBase\.FlushDataEvents\(\)') | Flushes buffered data events to subscribers\. |
 | [InitializeCapabilities\(IDictionary&lt;string,object&gt;\)](PosSharp.Core.UposDeviceBase.InitializeCapabilities(System.Collections.Generic.IDictionary_string,object_).md 'PosSharp\.Core\.UposDeviceBase\.InitializeCapabilities\(System\.Collections\.Generic\.IDictionary\<string,object\>\)') | Initializes the device capabilities with a frozen collection\. |
 | [OnCheckHealthAsync\(HealthCheckLevel, CancellationToken\)](PosSharp.Core.UposDeviceBase.OnCheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.OnCheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel, System\.Threading\.CancellationToken\)') | Called by [CheckHealthAsync\(HealthCheckLevel, CancellationToken\)](PosSharp.Core.UposDeviceBase.CheckHealthAsync(PosSharp.Abstractions.HealthCheckLevel,System.Threading.CancellationToken).md 'PosSharp\.Core\.UposDeviceBase\.CheckHealthAsync\(PosSharp\.Abstractions\.HealthCheckLevel, System\.Threading\.CancellationToken\)') to perform health check logic\. |

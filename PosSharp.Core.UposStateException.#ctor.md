@@ -2,21 +2,21 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')
 
 ## UposStateException Constructors
 
 | Overloads | |
 | :--- | :--- |
-| [UposStateException\(ControlState, IReadOnlyList&lt;ControlState&gt;, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor.md#PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(PosSharp\.Abstractions\.ControlState, System\.Collections\.Generic\.IReadOnlyList\<PosSharp\.Abstractions\.ControlState\>, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\. |
-| [UposStateException\(string, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor.md#PosSharp.Core.UposStateException.UposStateException(string,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(string, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\. |
+| [UposStateException\(ControlState, IReadOnlyList&lt;ControlState&gt;, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor#PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(PosSharp\.Abstractions\.ControlState, System\.Collections\.Generic\.IReadOnlyList\<PosSharp\.Abstractions\.ControlState\>, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\. |
+| [UposStateException\(string, UposErrorCode\)](PosSharp.Core.UposStateException.#ctor#PosSharp.Core.UposStateException.UposStateException(string,PosSharp.Abstractions.UposErrorCode) 'PosSharp\.Core\.UposStateException\.UposStateException\(string, PosSharp\.Abstractions\.UposErrorCode\)') | Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\. |
 
 <a name='ctor.md#PosSharp.Core.UposStateException.UposStateException(PosSharp.Abstractions.ControlState,System.Collections.Generic.IReadOnlyList_PosSharp.Abstractions.ControlState_,PosSharp.Abstractions.UposErrorCode)'></a>
 
 ## UposStateException\(ControlState, IReadOnlyList\<ControlState\>, UposErrorCode\) Constructor
 
-Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\.
+Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\.
 
 ```csharp
 public UposStateException(PosSharp.Abstractions.ControlState currentState, System.Collections.Generic.IReadOnlyList<PosSharp.Abstractions.ControlState> allowedStates, PosSharp.Abstractions.UposErrorCode errorCode=PosSharp.Abstractions.UposErrorCode.Failure);
@@ -45,7 +45,7 @@ The UPOS error code associated with this state exception\.
 
 ## UposStateException\(string, UposErrorCode\) Constructor
 
-Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException') class\.
+Initializes a new instance of the [UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException') class\.
 
 ```csharp
 public UposStateException(string message, PosSharp.Abstractions.UposErrorCode errorCode=PosSharp.Abstractions.UposErrorCode.Failure);

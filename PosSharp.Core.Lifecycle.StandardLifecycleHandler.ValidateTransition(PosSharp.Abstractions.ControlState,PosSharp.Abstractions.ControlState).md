@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle').[StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler.md 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler')
 
 ## StandardLifecycleHandler\.ValidateTransition\(ControlState, ControlState\) Method
 
@@ -30,5 +30,5 @@ Implements [ValidateTransition\(ControlState, ControlState\)](PosSharp.Core.Life
 
 #### Exceptions
 
-[UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException')  
+[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')  
 Thrown if the transition is invalid\.

@@ -2,15 +2,15 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp\.Core\.UposDeviceBase')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase')
 
 ## UposDeviceBase\.Dispose Method
 
 | Overloads | |
 | :--- | :--- |
-| [Dispose\(\)](PosSharp.Core.UposDeviceBase.Dispose.md#PosSharp.Core.UposDeviceBase.Dispose() 'PosSharp\.Core\.UposDeviceBase\.Dispose\(\)') | Performs application\-defined tasks associated with freeing, releasing, or resetting unmanaged resources\. |
-| [Dispose\(bool\)](PosSharp.Core.UposDeviceBase.Dispose.md#PosSharp.Core.UposDeviceBase.Dispose(bool) 'PosSharp\.Core\.UposDeviceBase\.Dispose\(bool\)') | Releases unmanaged and \- optionally \- managed resources\. |
+| [Dispose\(\)](PosSharp.Core.UposDeviceBase.Dispose#PosSharp.Core.UposDeviceBase.Dispose() 'PosSharp\.Core\.UposDeviceBase\.Dispose\(\)') | Performs application\-defined tasks associated with freeing, releasing, or resetting unmanaged resources\. |
+| [Dispose\(bool\)](PosSharp.Core.UposDeviceBase.Dispose#PosSharp.Core.UposDeviceBase.Dispose(bool) 'PosSharp\.Core\.UposDeviceBase\.Dispose\(bool\)') | Releases unmanaged and \- optionally \- managed resources\. |
 
 <a name='PosSharp.Core.UposDeviceBase.Dispose()'></a>
 

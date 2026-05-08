@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 
 ## StateTransitionResult\<TState\> Struct
 
@@ -21,7 +21,7 @@ public readonly record struct StateTransitionResult<TState> : System.IEquatable<
 
 状態の型。参照型に限定されます。
 
-Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')[PosSharp\.Core\.StateTransitionResult&lt;](PosSharp.Core.StateTransitionResult_TState_.md 'PosSharp\.Core\.StateTransitionResult\<TState\>')[TState](PosSharp.Core.StateTransitionResult_TState_.md#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')[&gt;](PosSharp.Core.StateTransitionResult_TState_.md 'PosSharp\.Core\.StateTransitionResult\<TState\>')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')
+Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')[PosSharp\.Core\.StateTransitionResult&lt;](PosSharp.Core.StateTransitionResult_TState_ 'PosSharp\.Core\.StateTransitionResult\<TState\>')[TState](PosSharp.Core.StateTransitionResult_TState_#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')[&gt;](PosSharp.Core.StateTransitionResult_TState_ 'PosSharp\.Core\.StateTransitionResult\<TState\>')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')
 
 | Constructors | |
 | :--- | :--- |
@@ -29,6 +29,6 @@ Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api
 
 | Properties | |
 | :--- | :--- |
-| [Changed](PosSharp.Core.StateTransitionResult_TState_.Changed.md 'PosSharp\.Core\.StateTransitionResult\<TState\>\.Changed') | 状態が実際に変更されたかどうか。 |
-| [NewState](PosSharp.Core.StateTransitionResult_TState_.NewState.md 'PosSharp\.Core\.StateTransitionResult\<TState\>\.NewState') | 遷移後の状態。 |
-| [OldState](PosSharp.Core.StateTransitionResult_TState_.OldState.md 'PosSharp\.Core\.StateTransitionResult\<TState\>\.OldState') | 遷移前の状態。 |
+| [Changed](PosSharp.Core.StateTransitionResult_TState_.Changed 'PosSharp\.Core\.StateTransitionResult\<TState\>\.Changed') | 状態が実際に変更されたかどうか。 |
+| [NewState](PosSharp.Core.StateTransitionResult_TState_.NewState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.NewState') | 遷移後の状態。 |
+| [OldState](PosSharp.Core.StateTransitionResult_TState_.OldState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.OldState') | 遷移前の状態。 |

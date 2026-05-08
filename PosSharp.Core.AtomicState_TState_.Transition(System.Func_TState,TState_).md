@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>')
 
 ## AtomicState\<TState\>\.Transition\(Func\<TState,TState\>\) Method
 
@@ -19,13 +19,13 @@ public PosSharp.Core.StateTransitionResult<TState> Transition(System.Func<TState
 
 <a name='PosSharp.Core.AtomicState_TState_.Transition(System.Func_TState,TState_).transform'></a>
 
-`transform` [System\.Func&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')[TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[,](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')[TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')
+`transform` [System\.Func&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')[TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[,](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')[TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.func-2 'System\.Func\`2')
 
 現在の状態を受け取り、新しい状態を返す変換関数。
 同一参照を返した場合、遷移は行われません。
 
 #### Returns
-[PosSharp\.Core\.StateTransitionResult&lt;](PosSharp.Core.StateTransitionResult_TState_.md 'PosSharp\.Core\.StateTransitionResult\<TState\>')[TState](PosSharp.Core.AtomicState_TState_.md#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[&gt;](PosSharp.Core.StateTransitionResult_TState_.md 'PosSharp\.Core\.StateTransitionResult\<TState\>')  
+[PosSharp\.Core\.StateTransitionResult&lt;](PosSharp.Core.StateTransitionResult_TState_ 'PosSharp\.Core\.StateTransitionResult\<TState\>')[TState](PosSharp.Core.AtomicState_TState_#PosSharp.Core.AtomicState_TState_.TState 'PosSharp\.Core\.AtomicState\<TState\>\.TState')[&gt;](PosSharp.Core.StateTransitionResult_TState_ 'PosSharp\.Core\.StateTransitionResult\<TState\>')  
 遷移結果。
 
 #### Exceptions

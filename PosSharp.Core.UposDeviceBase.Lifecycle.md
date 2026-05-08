@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposDeviceBase](PosSharp.Core.UposDeviceBase.md 'PosSharp\.Core\.UposDeviceBase')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposDeviceBase](PosSharp.Core.UposDeviceBase 'PosSharp\.Core\.UposDeviceBase')
 
 ## UposDeviceBase\.Lifecycle Property
 
@@ -14,4 +14,4 @@ protected PosSharp.Core.Lifecycle.UposLifecycleManager Lifecycle { protected get
 ```
 
 #### Property Value
-[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager.md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')
+[UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager')

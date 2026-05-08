@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle')
 
 ## UposLifecycleManager Class
 
@@ -21,7 +21,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 | Properties | |
 | :--- | :--- |
-| [IsStateVerificationEnabled](PosSharp.Core.Lifecycle.UposLifecycleManager.IsStateVerificationEnabled.md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.IsStateVerificationEnabled') | Gets or sets a value indicating whether state verification is enabled\. |
+| [IsStateVerificationEnabled](PosSharp.Core.Lifecycle.UposLifecycleManager.IsStateVerificationEnabled 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.IsStateVerificationEnabled') | Gets or sets a value indicating whether state verification is enabled\. |
 
 | Methods | |
 | :--- | :--- |
@@ -39,5 +39,5 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [PreRelease\(\)](PosSharp.Core.Lifecycle.UposLifecycleManager.PreRelease().md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.PreRelease\(\)') | Validates requirements before releasing the device\. |
 | [Reset\(\)](PosSharp.Core.Lifecycle.UposLifecycleManager.Reset().md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.Reset\(\)') | Resets the device to the closed state\. |
 | [TransitionTo\(ControlState\)](PosSharp.Core.Lifecycle.UposLifecycleManager.TransitionTo(PosSharp.Abstractions.ControlState).md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.TransitionTo\(PosSharp\.Abstractions\.ControlState\)') | Transitions the device to the specified state\. |
-| [VerifyState\(ControlState\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState.md#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\)') | Verifies that the device is in the required state\. |
-| [VerifyState\(ControlState\[\]\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState.md#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[]) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\[\]\)') | Verifies that the device is in one of the allowed states\. |
+| [VerifyState\(ControlState\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\)') | Verifies that the device is in the required state\. |
+| [VerifyState\(ControlState\[\]\)](PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState#PosSharp.Core.Lifecycle.UposLifecycleManager.VerifyState(PosSharp.Abstractions.ControlState[]) 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager\.VerifyState\(PosSharp\.Abstractions\.ControlState\[\]\)') | Verifies that the device is in one of the allowed states\. |

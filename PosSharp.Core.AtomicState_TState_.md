@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 
 ## AtomicState\<TState\> Class
 
@@ -28,11 +28,11 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 | Constructors | |
 | :--- | :--- |
-| [AtomicState\(TState\)](PosSharp.Core.AtomicState_TState_.AtomicState(TState).md 'PosSharp\.Core\.AtomicState\<TState\>\.AtomicState\(TState\)') | [AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_.md 'PosSharp\.Core\.AtomicState\<TState\>') の新しいインスタンスを初期化します。 |
+| [AtomicState\(TState\)](PosSharp.Core.AtomicState_TState_.AtomicState(TState).md 'PosSharp\.Core\.AtomicState\<TState\>\.AtomicState\(TState\)') | [AtomicState&lt;TState&gt;](PosSharp.Core.AtomicState_TState_ 'PosSharp\.Core\.AtomicState\<TState\>') の新しいインスタンスを初期化します。 |
 
 | Properties | |
 | :--- | :--- |
-| [Current](PosSharp.Core.AtomicState_TState_.Current.md 'PosSharp\.Core\.AtomicState\<TState\>\.Current') | 現在の状態を取得します。 |
+| [Current](PosSharp.Core.AtomicState_TState_.Current 'PosSharp\.Core\.AtomicState\<TState\>\.Current') | 現在の状態を取得します。 |
 
 | Methods | |
 | :--- | :--- |

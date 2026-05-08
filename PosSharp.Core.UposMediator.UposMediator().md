@@ -2,12 +2,12 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposMediator](PosSharp.Core.UposMediator.md 'PosSharp\.Core\.UposMediator')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposMediator](PosSharp.Core.UposMediator 'PosSharp\.Core\.UposMediator')
 
 ## UposMediator\(\) Constructor
 
-Initializes a new instance of the [UposMediator](PosSharp.Core.UposMediator.md 'PosSharp\.Core\.UposMediator') class\.
+Initializes a new instance of the [UposMediator](PosSharp.Core.UposMediator 'PosSharp\.Core\.UposMediator') class\.
 
 ```csharp
 public UposMediator();

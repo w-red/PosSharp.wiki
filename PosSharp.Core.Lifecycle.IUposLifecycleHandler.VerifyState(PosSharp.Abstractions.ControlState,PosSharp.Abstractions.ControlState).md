@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle').[IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler.md 'PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle').[IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler 'PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler')
 
 ## IUposLifecycleHandler\.VerifyState\(ControlState, ControlState\) Method
 
@@ -28,5 +28,5 @@ The minimum state required for the operation\.
 
 #### Exceptions
 
-[UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException')  
+[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')  
 Thrown if the current state does not meet requirements\.

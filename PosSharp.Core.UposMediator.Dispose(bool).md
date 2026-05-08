@@ -2,12 +2,12 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposMediator](PosSharp.Core.UposMediator.md 'PosSharp\.Core\.UposMediator')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposMediator](PosSharp.Core.UposMediator 'PosSharp\.Core\.UposMediator')
 
 ## UposMediator\.Dispose\(bool\) Method
 
-Releases the unmanaged resources used by the [UposMediator](PosSharp.Core.UposMediator.md 'PosSharp\.Core\.UposMediator') and optionally releases the managed resources\.
+Releases the unmanaged resources used by the [UposMediator](PosSharp.Core.UposMediator 'PosSharp\.Core\.UposMediator') and optionally releases the managed resources\.
 
 ```csharp
 protected virtual void Dispose(bool disposing);

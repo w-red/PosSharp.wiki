@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[StateTransitionResult&lt;TState&gt;](PosSharp.Core.StateTransitionResult_TState_.md 'PosSharp\.Core\.StateTransitionResult\<TState\>')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[StateTransitionResult&lt;TState&gt;](PosSharp.Core.StateTransitionResult_TState_ 'PosSharp\.Core\.StateTransitionResult\<TState\>')
 
 ## StateTransitionResult\(TState, TState, bool\) Constructor
 
@@ -16,13 +16,13 @@ public StateTransitionResult(TState OldState, TState NewState, bool Changed);
 
 <a name='PosSharp.Core.StateTransitionResult_TState_.StateTransitionResult(TState,TState,bool).OldState'></a>
 
-`OldState` [TState](PosSharp.Core.StateTransitionResult_TState_.md#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')
+`OldState` [TState](PosSharp.Core.StateTransitionResult_TState_#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')
 
 遷移前の状態。
 
 <a name='PosSharp.Core.StateTransitionResult_TState_.StateTransitionResult(TState,TState,bool).NewState'></a>
 
-`NewState` [TState](PosSharp.Core.StateTransitionResult_TState_.md#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')
+`NewState` [TState](PosSharp.Core.StateTransitionResult_TState_#PosSharp.Core.StateTransitionResult_TState_.TState 'PosSharp\.Core\.StateTransitionResult\<TState\>\.TState')
 
 遷移後の状態。
 

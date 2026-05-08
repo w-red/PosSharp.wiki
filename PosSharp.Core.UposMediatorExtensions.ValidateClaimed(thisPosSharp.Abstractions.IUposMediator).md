@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[UposMediatorExtensions](PosSharp.Core.UposMediatorExtensions.md 'PosSharp\.Core\.UposMediatorExtensions')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[UposMediatorExtensions](PosSharp.Core.UposMediatorExtensions 'PosSharp\.Core\.UposMediatorExtensions')
 
 ## UposMediatorExtensions\.ValidateClaimed\(this IUposMediator\) Method
 
@@ -22,5 +22,5 @@ The mediator\.
 
 #### Exceptions
 
-[UposStateException](PosSharp.Core.UposStateException.md 'PosSharp\.Core\.UposStateException')  
+[UposStateException](PosSharp.Core.UposStateException 'PosSharp\.Core\.UposStateException')  
 The device is closed\.

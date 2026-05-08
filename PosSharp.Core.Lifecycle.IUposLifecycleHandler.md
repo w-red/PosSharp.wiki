@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle.md 'PosSharp\.Core\.Lifecycle')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core\.Lifecycle](PosSharp.Core.Lifecycle 'PosSharp\.Core\.Lifecycle')
 
 ## IUposLifecycleHandler Interface
 
@@ -14,7 +14,7 @@ public interface IUposLifecycleHandler
 ```
 
 Derived  
-&#8627; [StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler.md 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler')
+&#8627; [StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler')
 
 | Methods | |
 | :--- | :--- |

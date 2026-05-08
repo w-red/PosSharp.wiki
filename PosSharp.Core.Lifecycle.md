@@ -2,15 +2,15 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
+#### [PosSharp\.Core](index 'index')
 
 ## PosSharp\.Core\.Lifecycle Namespace
 
 | Classes | |
 | :--- | :--- |
-| [StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler.md 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler') | Implements standard UPOS lifecycle rules\. |
-| [UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager.md 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager') | Manages the lifecycle of a UPOS device by coordinating state transitions\. |
+| [StandardLifecycleHandler](PosSharp.Core.Lifecycle.StandardLifecycleHandler 'PosSharp\.Core\.Lifecycle\.StandardLifecycleHandler') | Implements standard UPOS lifecycle rules\. |
+| [UposLifecycleManager](PosSharp.Core.Lifecycle.UposLifecycleManager 'PosSharp\.Core\.Lifecycle\.UposLifecycleManager') | Manages the lifecycle of a UPOS device by coordinating state transitions\. |
 
 | Interfaces | |
 | :--- | :--- |
-| [IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler.md 'PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler') | Defines rules for UPOS device state transitions\. |
+| [IUposLifecycleHandler](PosSharp.Core.Lifecycle.IUposLifecycleHandler 'PosSharp\.Core\.Lifecycle\.IUposLifecycleHandler') | Defines rules for UPOS device state transitions\. |

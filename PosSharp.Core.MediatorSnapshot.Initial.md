@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core').[MediatorSnapshot](PosSharp.Core.MediatorSnapshot.md 'PosSharp\.Core\.MediatorSnapshot')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core').[MediatorSnapshot](PosSharp.Core.MediatorSnapshot 'PosSharp\.Core\.MediatorSnapshot')
 
 ## MediatorSnapshot\.Initial Property
 
@@ -14,4 +14,4 @@ public static PosSharp.Core.MediatorSnapshot Initial { get; }
 ```
 
 #### Property Value
-[MediatorSnapshot](PosSharp.Core.MediatorSnapshot.md 'PosSharp\.Core\.MediatorSnapshot')
+[MediatorSnapshot](PosSharp.Core.MediatorSnapshot 'PosSharp\.Core\.MediatorSnapshot')

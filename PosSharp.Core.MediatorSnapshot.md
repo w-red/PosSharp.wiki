@@ -2,8 +2,8 @@
 
 ---
 
-#### [PosSharp\.Core](index.md 'index')
-### [PosSharp\.Core](PosSharp.Core.md 'PosSharp\.Core')
+#### [PosSharp\.Core](index 'index')
+### [PosSharp\.Core](PosSharp.Core 'PosSharp\.Core')
 
 ## MediatorSnapshot Class
 
@@ -15,7 +15,7 @@ public sealed record MediatorSnapshot : System.IEquatable<PosSharp.Core.Mediator
 
 Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') &#129106; MediatorSnapshot
 
-Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')[MediatorSnapshot](PosSharp.Core.MediatorSnapshot.md 'PosSharp\.Core\.MediatorSnapshot')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')
+Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')[MediatorSnapshot](PosSharp.Core.MediatorSnapshot 'PosSharp\.Core\.MediatorSnapshot')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1 'System\.IEquatable\`1')
 
 | Constructors | |
 | :--- | :--- |
@@ -23,9 +23,9 @@ Implements [System\.IEquatable&lt;](https://learn.microsoft.com/en-us/dotnet/api
 
 | Properties | |
 | :--- | :--- |
-| [DataCount](PosSharp.Core.MediatorSnapshot.DataCount.md 'PosSharp\.Core\.MediatorSnapshot\.DataCount') | キューに入っているデータイベントの数。 |
-| [Initial](PosSharp.Core.MediatorSnapshot.Initial.md 'PosSharp\.Core\.MediatorSnapshot\.Initial') | デフォルトの初期状態を取得します。 |
-| [IsBusy](PosSharp.Core.MediatorSnapshot.IsBusy.md 'PosSharp\.Core\.MediatorSnapshot\.IsBusy') | デバイスが操作を実行中かどうか。 |
-| [LastError](PosSharp.Core.MediatorSnapshot.LastError.md 'PosSharp\.Core\.MediatorSnapshot\.LastError') | 最後に発生したエラーコード。 |
-| [LastErrorExtended](PosSharp.Core.MediatorSnapshot.LastErrorExtended.md 'PosSharp\.Core\.MediatorSnapshot\.LastErrorExtended') | 最後に発生したエラーの詳細コード。 |
-| [State](PosSharp.Core.MediatorSnapshot.State.md 'PosSharp\.Core\.MediatorSnapshot\.State') | デバイスの現在の論理状態。 |
+| [DataCount](PosSharp.Core.MediatorSnapshot.DataCount 'PosSharp\.Core\.MediatorSnapshot\.DataCount') | キューに入っているデータイベントの数。 |
+| [Initial](PosSharp.Core.MediatorSnapshot.Initial 'PosSharp\.Core\.MediatorSnapshot\.Initial') | デフォルトの初期状態を取得します。 |
+| [IsBusy](PosSharp.Core.MediatorSnapshot.IsBusy 'PosSharp\.Core\.MediatorSnapshot\.IsBusy') | デバイスが操作を実行中かどうか。 |
+| [LastError](PosSharp.Core.MediatorSnapshot.LastError 'PosSharp\.Core\.MediatorSnapshot\.LastError') | 最後に発生したエラーコード。 |
+| [LastErrorExtended](PosSharp.Core.MediatorSnapshot.LastErrorExtended 'PosSharp\.Core\.MediatorSnapshot\.LastErrorExtended') | 最後に発生したエラーの詳細コード。 |
+| [State](PosSharp.Core.MediatorSnapshot.State 'PosSharp\.Core\.MediatorSnapshot\.State') | デバイスの現在の論理状態。 |
