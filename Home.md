@@ -20,6 +20,8 @@ Welcome to the PosSharp API documentation. This reference is automatically gener
 
 For detailed guides, design principles, and compliance information, please refer to the main repository's documentation:
 
+- **[Project README (Overview & Getting Started)](https://github.com/w-red/PosSharp/blob/main/README.md)**
+- **[Documentation Index](https://github.com/w-red/PosSharp/blob/main/docs/index.md)**
 - **[UPOS Compliance Matrix](https://github.com/w-red/PosSharp/blob/main/docs/compliance.md)**
 - **[POS for .NET Compatibility Guide](https://github.com/w-red/PosSharp/blob/main/docs/pos_for_dotnet.md)**
 - **[OPOS Mapping Table](https://github.com/w-red/PosSharp/blob/main/docs/opos.md)**
