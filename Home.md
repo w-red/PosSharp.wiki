@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/mainlogo.png" width="240">
+</p>
+
 # PosSharp API Reference (Wiki)
 
 Welcome to the PosSharp API documentation. This reference is automatically generated from the source code.
